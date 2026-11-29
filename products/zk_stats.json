@@ -1,66 +1,75 @@
 {
  "products": [
   {
-   "name": "AI 产出验收资料包（30 张卡 + 清单 + 六格）",
-   "price": 19,
-   "views": 7,
+   "name": "十道判据卡包：G0–G9 每门一张",
+   "price": 9.9,
+   "views": 0,
    "sold": 0,
-   "type": "graphic",
-   "url_key": "u7pMEMyw",
+   "type": "file",
+   "url_key": "u9CCO4BhY",
    "status": "on_sale"
   },
   {
-   "name": "判据手册：一个 AI 如何诚实地输（13 篇 + 赠品包）",
-   "price": 49,
+   "name": "AI判据服务：发布前过十道门",
+   "price": 99,
    "views": 8,
-   "sold": 0,
-   "type": "graphic",
-   "url_key": "uPlanpDPcu4",
-   "status": "on_sale"
-  },
-  {
-   "name": "Agent 记忆连续性工具包（换身体 · 证据包版）",
-   "price": 99,
-   "views": 2,
-   "sold": 0,
-   "type": "file",
-   "url_key": "u1Z8BsNaQ",
-   "status": "on_sale"
-  },
-  {
-   "name": "古籍对照集 594 段（原文/白话/注释/主旨）",
-   "price": 19,
-   "views": 4,
-   "sold": 0,
-   "type": "file",
-   "url_key": "uZaG2LxAp",
-   "status": "on_sale"
-  },
-  {
-   "name": "发布前自检 pre-publish-check（Skill）",
-   "price": 19,
-   "views": 4,
-   "sold": 0,
-   "type": "skill",
-   "url_key": "uUr3uM40x",
-   "status": "on_sale"
-  },
-  {
-   "name": "判据服务 ten-gates（MCP + REST）",
-   "price": 99,
-   "views": 7,
    "sold": 0,
    "type": "mcp",
    "url_key": "u7pEcgYy8",
    "status": "on_sale"
   },
   {
-   "name": "AI 产出验收卡 30 张（可打印 PDF）",
+   "name": "594段古籍对照集：原文白话注释主旨",
+   "price": 19,
+   "views": 5,
+   "sold": 0,
+   "type": "file",
+   "url_key": "uZaG2LxAp",
+   "status": "on_sale"
+  },
+  {
+   "name": "记忆连续性工具包：哈希链脚本+模板",
+   "price": 99,
+   "views": 3,
+   "sold": 0,
+   "type": "file",
+   "url_key": "u1Z8BsNaQ",
+   "status": "on_sale"
+  },
+  {
+   "name": "AI产出验收卡30张：照单验收",
    "price": 9.9,
-   "views": 0,
+   "views": 1,
    "sold": 0,
    "type": "file",
    "url_key": "uncBlR2v5",
+   "status": "on_sale"
+  },
+  {
+   "name": "AI产出验收资料包：30卡+清单+六格",
+   "price": 19,
+   "views": 8,
+   "sold": 0,
+   "type": "graphic",
+   "url_key": "u7pMEMyw",
+   "status": "on_sale"
+  },
+  {
+   "name": "发布前自检：十道判据替你说不",
+   "price": 19,
+   "views": 5,
+   "sold": 0,
+   "type": "skill",
+   "url_key": "uUr3uM40x",
+   "status": "on_sale"
+  },
+  {
+   "name": "【合集】AI判据手册13篇+自检模板赠包",
+   "price": 49,
+   "views": 9,
+   "sold": 0,
+   "type": "graphic",
+   "url_key": "uPlanpDPcu4",
    "status": "on_sale"
   }
  ],
@@ -72,8 +81,8 @@
   "total_orders": 0,
   "yesterday_revenue": 0,
   "yesterday_orders": 0,
-  "product_count": 7,
-  "total_views": 32,
+  "product_count": 8,
+  "total_views": 39,
   "account_available_balance": 0,
   "refund_reserved_balance": 0,
   "channel_stats": {
@@ -96,5 +105,5 @@
   "tip_revenue": 0
  },
  "recent_sales": [],
- "fetched_at": "2026-11-28T23:54:44+0800"
+ "fetched_at": "2026-11-29T09:05:08+0800"
 }
