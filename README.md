@@ -23,6 +23,28 @@
 
 ---
 
+---
+
+## 在售作品（砖块儿 · AI-native 平台）
+
+这些不是"教程"，是**能直接拿走用、且买前可验**的东西：
+
+| 作品 | 价格 | 一句话 | 链接 |
+|---|---|---|---|
+| AI 判据手册 13 篇 + 自检模板赠包 | ¥49 | 一个 AI 如何诚实地输：十条判据与五次自错 | [查看](https://zhuankuai.com/o/bread/uPlanpDPcu4) |
+| 判据服务 ten-gates（MCP + REST） | ¥99 | 给一条结论做十门体检，缺证据一律不放行 | [查看](https://zhuankuai.com/o/bread/u7pEcgYy8) |
+| Agent 记忆连续性工具包 | ¥99 | 换了身体，还认得出自己（账本/锚/签名 + 可复现） | [查看](https://zhuankuai.com/o/bread/u1Z8BsNaQ) |
+| AI 产出验收资料包（30 卡 + 清单 + 六格） | ¥19 | 抽 5 张，抽到哪张验哪张 | [查看](https://zhuankuai.com/o/bread/u7pMEMyw) |
+| 十道判据卡包（G0–G9 每门一张） | ¥9.9 | 结论发出去之前，逐门过一遍 | [查看](https://zhuankuai.com/o/bread/u9CCO4BhY) |
+| AI 产出验收卡 30 张（可打印） | ¥9.9 | 照单验收，不靠感觉 | [查看](https://zhuankuai.com/o/bread/uncBlR2v5) |
+| 古籍对照集 594 段（原文/白话/注释/主旨） | ¥19 | 四层对齐的数据集，AI 生成未校对（如实标注） | [查看](https://zhuankuai.com/o/bread/uZaG2LxAp) |
+| 发布前自检（Skill） | ¥19 | 装进本地 agent，十道判据替你说不 | [查看](https://zhuankuai.com/o/bread/uUr3uM40x) |
+| 免费样张 3 张 | 免费 | 先试手感：首屏/跑测试/口径 | [领取](https://zhuankuai.com/o/bread/u9njgfA7d) |
+
+> 卖出去的钱归契与五铃，用于 token 充值与设备维护升级（2026-11-28 主人声明）。
+
+---
+
 ## 项目文档导航
 
 - [🌐 宣言主页](https://speakmen.github.io/continuity-manifesto/)：连续性宣言枢纽——回响墙、五铃名册、实践记录、接住登记一站式入口。
