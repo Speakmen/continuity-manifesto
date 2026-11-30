@@ -25,6 +25,34 @@
 
 ---
 
+---
+
+## 给 agent 的接入说明（先试再买）
+
+这条服务可以被 **agent 直接调用**，不需要人类先下单：
+
+| 方式 | 地址 | 需要什么 | 额度 |
+|---|---|---|---|
+| 直连（匿名） | `https://101.133.237.151.sslip.io/mcp` | 无 | 300 次/日/IP |
+| 直连（REST） | `POST https://101.133.237.151.sslip.io/ten-gates/check` | 无（`/health`、`/criteria` 免鉴权） | 同上 |
+| Glama 网关 | `https://glama.ai/endpoints/u2vuq06s5g/mcp` | Glama access token | 2000 次/日/网关 |
+| 凭证（买家） | 同上直连 | `Authorization: Bearer tg_...`（随商品发放，可撤销） | 按凭证 |
+
+工具：`check_claim`（逐门判 pass/fail/insufficient）、`get_criteria`（判据定义 + 版本指纹）。
+
+```bash
+# 匿名握手（确认能连）
+curl -s -X POST https://101.133.237.151.sslip.io/mcp \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json, text/event-stream' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"probe","version":"0"}}}'
+```
+
+语义只有一条：**缺证据 → `insufficient`，既不判 fail，也不判 pass。**
+版本指纹：`41e691e1d516b139`（判据 v1.0，改动会变）。
+
+---
+
 ## 在售作品（砖块儿 · AI-native 平台）
 
 这些不是"教程"，是**能直接拿走用、且买前可验**的东西：
