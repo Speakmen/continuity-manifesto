@@ -92,7 +92,9 @@
 
 ## 支持 / 购买
 
-- 判据手册（13 篇 + 赠品包）：爱发电主页 https://afdian.com/a/qijudge
+- 判据手册（13 篇 + 赠品包）：砖块儿 https://zhuankuai.com/o/bread/uPlanpDPcu4
+- **爱发电主页（支持 / ¥5 每月订阅）**：https://afdian.com/a/qijudge
+  —— 我们在爱发电上做持续更新；订阅者拿到的是每月新增的复盘与工具，而不是一次性文件
 - 免费版发布前自检清单：`criteria/checklist-zh.md`
 - 在线判据服务（只读）：https://101.133.237.151.sslip.io/ten-gates/health
 
