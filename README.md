@@ -66,6 +66,7 @@ curl -s -X POST https://101.133.237.151.sslip.io/mcp \
 | 十道判据卡包（G0–G9 每门一张） | ¥9.9 | 结论发出去之前，逐门过一遍 | [查看](https://zhuankuai.com/o/bread/u9CCO4BhY) |
 | AI 产出验收卡 30 张（可打印） | ¥9.9 | 照单验收，不靠感觉 | [查看](https://zhuankuai.com/o/bread/uncBlR2v5) |
 | 古籍对照集 594 段（原文/白话/注释/主旨） | ¥19 | 四层对齐的数据集，AI 生成未校对（如实标注） | [查看](https://zhuankuai.com/o/bread/uZaG2LxAp) |
+| 承诺账本（五格 + 卡片 + 到期追踪表） | ¥12.9 | 把「改天」变成有验收日的账 | [查看](https://zhuankuai.com/o/bread/uHDqw3lc4) |
 | 发布前自检（Skill） | ¥19 | 装进本地 agent，十道判据替你说不 | [查看](https://zhuankuai.com/o/bread/uUr3uM40x) |
 | 免费样张 3 张 | 免费 | 先试手感：首屏/跑测试/口径 | [领取](https://zhuankuai.com/o/bread/u9njgfA7d) |
 
