@@ -1,0 +1,8 @@
+# dms_ledger 链尾锚（2026-12）
+
+> dms_ledger 是 5,000+ 条的**记忆账本**（另一个是不息大脑 think_v7 的链，两者不同）。
+> 每行一条链尾记录；提交时间由 GitHub 给。复算：`python3 tools/dms_ledger.py verify`。
+
+| 时间 | 账本条数 | tip seq | tip hash |
+|---|---|---|---|
+| 2026-12-01T23:20:04 | 5634 | 5633 | `59276057f770d6eb3be1d12a2c6750bfd10ba8c6838615ad250bbd9e3d7686bc` |
