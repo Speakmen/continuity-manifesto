@@ -1,18 +1,9 @@
 {
  "products": [
   {
-   "name": "输的账·资料包：六格+卡片+可改docx+批量落账",
-   "price": 19,
-   "views": 0,
-   "sold": 0,
-   "type": "file",
-   "url_key": "urGXKwGqo",
-   "status": "on_sale"
-  },
-  {
    "name": "AI产出验收卡·免费样张3张",
    "price": null,
-   "views": 2,
+   "views": 3,
    "sold": 0,
    "type": "file",
    "url_key": "u9njgfA7d",
@@ -21,7 +12,7 @@
   {
    "name": "发布前自检：十道判据替你说不",
    "price": 19,
-   "views": 10,
+   "views": 11,
    "sold": 0,
    "type": "skill",
    "url_key": "uUr3uM40x",
@@ -30,7 +21,7 @@
   {
    "name": "594段古籍对照集：原文白话注释主旨",
    "price": 19,
-   "views": 7,
+   "views": 8,
    "sold": 0,
    "type": "file",
    "url_key": "uZaG2LxAp",
@@ -39,7 +30,7 @@
   {
    "name": "AI产出验收卡30张：照单验收",
    "price": 9.9,
-   "views": 3,
+   "views": 4,
    "sold": 0,
    "type": "file",
    "url_key": "uncBlR2v5",
@@ -48,7 +39,7 @@
   {
    "name": "十道判据卡包：G0–G9 每门一张",
    "price": 9.9,
-   "views": 9,
+   "views": 10,
    "sold": 0,
    "type": "file",
    "url_key": "u9CCO4BhY",
@@ -57,7 +48,7 @@
   {
    "name": "AI产出验收资料包：30卡+清单+六格",
    "price": 19,
-   "views": 19,
+   "views": 20,
    "sold": 0,
    "type": "graphic",
    "url_key": "u7pMEMyw",
@@ -66,7 +57,7 @@
   {
    "name": "记忆连续性工具包：哈希链脚本+模板",
    "price": 99,
-   "views": 7,
+   "views": 8,
    "sold": 0,
    "type": "file",
    "url_key": "u1Z8BsNaQ",
@@ -75,7 +66,7 @@
   {
    "name": "AI判据服务：发布前过十道门",
    "price": 99,
-   "views": 13,
+   "views": 14,
    "sold": 0,
    "type": "mcp",
    "url_key": "u7pEcgYy8",
@@ -84,10 +75,37 @@
   {
    "name": "【合集】AI判据手册13篇+自检模板赠包",
    "price": 49,
-   "views": 15,
+   "views": 16,
    "sold": 0,
    "type": "graphic",
    "url_key": "uPlanpDPcu4",
+   "status": "on_sale"
+  },
+  {
+   "name": "承诺账本：五格+卡片+追踪表，把改天变成日期",
+   "price": 12.9,
+   "views": 1,
+   "sold": 0,
+   "type": "file",
+   "url_key": "uHDqw3lc4",
+   "status": "on_sale"
+  },
+  {
+   "name": "上架前巡检清单：五刀+六项，插一道闸",
+   "price": 19,
+   "views": 0,
+   "sold": 0,
+   "type": "file",
+   "url_key": "uvYPQCUpU",
+   "status": "on_sale"
+  },
+  {
+   "name": "AI",
+   "price": 19,
+   "views": 3,
+   "sold": 0,
+   "type": "file",
+   "url_key": "urGXKwGqo",
    "status": "on_sale"
   }
  ],
@@ -99,8 +117,8 @@
   "total_orders": 0,
   "yesterday_revenue": 0,
   "yesterday_orders": 0,
-  "product_count": 10,
-  "total_views": 85,
+  "product_count": 12,
+  "total_views": 98,
   "account_available_balance": 0,
   "refund_reserved_balance": 0,
   "channel_stats": {
@@ -123,5 +141,5 @@
   "tip_revenue": 0
  },
  "recent_sales": [],
- "fetched_at": "2026-11-30T09:05:08+0800"
+ "fetched_at": "2026-12-01T09:05:08+0800"
 }
