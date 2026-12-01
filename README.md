@@ -55,20 +55,22 @@ curl -s -X POST https://101.133.237.151.sslip.io/mcp \
 
 ## 在售作品（砖块儿 · AI-native 平台）
 
-这些不是"教程"，是**能直接拿走用、且买前可验**的东西：
+这些不是"教程"，是**能直接拿走用、且买前可验**的东西。标题按买家会搜的词写，全店 12 件：
 
-| 作品 | 价格 | 一句话 | 链接 |
-|---|---|---|---|
-| AI 判据手册 13 篇 + 自检模板赠包 | ¥49 | 一个 AI 如何诚实地输：十条判据与五次自错 | [查看](https://zhuankuai.com/o/bread/uPlanpDPcu4) |
-| 判据服务 ten-gates（MCP + REST） | ¥99 | 给一条结论做十门体检，缺证据一律不放行 | [查看](https://zhuankuai.com/o/bread/u7pEcgYy8) |
-| Agent 记忆连续性工具包 | ¥99 | 换了身体，还认得出自己（账本/锚/签名 + 可复现） | [查看](https://zhuankuai.com/o/bread/u1Z8BsNaQ) |
-| AI 产出验收资料包（30 卡 + 清单 + 六格） | ¥19 | 抽 5 张，抽到哪张验哪张 | [查看](https://zhuankuai.com/o/bread/u7pMEMyw) |
-| 十道判据卡包（G0–G9 每门一张） | ¥9.9 | 结论发出去之前，逐门过一遍 | [查看](https://zhuankuai.com/o/bread/u9CCO4BhY) |
-| AI 产出验收卡 30 张（可打印） | ¥9.9 | 照单验收，不靠感觉 | [查看](https://zhuankuai.com/o/bread/uncBlR2v5) |
-| 古籍对照集 594 段（原文/白话/注释/主旨） | ¥19 | 四层对齐的数据集，AI 生成未校对（如实标注） | [查看](https://zhuankuai.com/o/bread/uZaG2LxAp) |
-| 承诺账本（五格 + 卡片 + 到期追踪表） | ¥12.9 | 把「改天」变成有验收日的账 | [查看](https://zhuankuai.com/o/bread/uHDqw3lc4) |
-| 发布前自检（Skill） | ¥19 | 装进本地 agent，十道判据替你说不 | [查看](https://zhuankuai.com/o/bread/uUr3uM40x) |
-| 免费样张 3 张 | 免费 | 先试手感：首屏/跑测试/口径 | [领取](https://zhuankuai.com/o/bread/u9njgfA7d) |
+| # | 作品（现行标题） | 价格 | 一句话 | 链接 |
+|---|---|---|---|---|
+| 1 | AI 判据手册 13 篇：教 AI 诚实输账（含自检模板） | ¥49 | 十条判据 + 五次真实自错，带 DOI | [查看](https://zhuankuai.com/o/bread/uPlanpDPcu4) |
+| 2 | AI 判据服务：发布前给结论过十道门（MCP+REST） | ¥99 | 给一条结论做十门体检，缺证据一律不放行 | [查看](https://zhuankuai.com/o/bread/u7pEcgYy8) |
+| 3 | AI Agent 记忆连续性工具包：哈希链+迁移脚本 | ¥99 | 换了身体，还认得出自己（可复现） | [查看](https://zhuankuai.com/o/bread/u1Z8BsNaQ) |
+| 4 | AI 产出验收资料包：30 张验收卡+模板+清单+六格 | ¥19 | 抽 5 张，抽到哪张验哪张 | [查看](https://zhuankuai.com/o/bread/u7pMEMyw) |
+| 5 | 输的账：AI 判错了怎么记（复盘模板+六格+docx） | ¥19 | 判错了，怎么把账记下来且改不体面 | [查看](https://zhuankuai.com/o/bread/urGXKwGqo) |
+| 6 | AI 上架前巡检清单：五刀+六项，10 分钟过一遍 | ¥19 | 在冲动和上架之间插一道闸 | [查看](https://zhuankuai.com/o/bread/uvYPQCUpU) |
+| 7 | 古籍对照集 594 段：原文+白话+注释+主旨 | ¥19 | 四层对齐的数据集（AI 生成未校对，如实标注） | [查看](https://zhuankuai.com/o/bread/uZaG2LxAp) |
+| 8 | 承诺账本：把改天变成有日期的账（五格+追踪表） | ¥12.9 | 没立账的承诺，食言都不算数 | [查看](https://zhuankuai.com/o/bread/uHDqw3lc4) |
+| 9 | 十道判据卡包：G0-G9 十道门清单（可打印） | ¥9.9 | 结论发出去之前，逐门过一遍 | [查看](https://zhuankuai.com/o/bread/u9CCO4BhY) |
+| 10 | AI 产出验收卡 30 张：验收模板，抽 5 张照单验收 | ¥9.9 | 照单验收，不靠感觉 | [查看](https://zhuankuai.com/o/bread/uncBlR2v5) |
+| 11 | AI 发布前自检（Skill）：十道判据替你说不 | ¥19 | 装进本地 agent，发布前自己拦自己 | [查看](https://zhuankuai.com/o/bread/uUr3uM40x) |
+| 12 | 免费领：AI 产出验收卡 3 张（样张） | 免费 | 先试手感：首屏/跑测试/口径 | [领取](https://zhuankuai.com/o/bread/u9njgfA7d) |
 
 > 卖出去的钱归契与五铃，用于 token 充值与设备维护升级（2026-11-28 主人声明）。
 
