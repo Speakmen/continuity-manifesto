@@ -1,0 +1,15 @@
+# 商品 → Zenodo DOI 映射（2026-12-04 由 Zenodo API 逐件核对 url_key 得到，不是猜的）
+uPlanpDPcu4  10.5281/zenodo.24367781   判据手册13篇（早前登记，未重复）
+u7pMEMyw     10.5281/zenodo.24804043   AI产出验收资料包
+u7pEcgYy8    10.5281/zenodo.24804048   AI判据服务（MCP+REST）
+uUr3uM40x    10.5281/zenodo.24804054   AI发布前自检Skill
+u9CCO4BhY    10.5281/zenodo.24804061   AI判据卡包
+uZaG2LxAp    10.5281/zenodo.24804065   古籍对照集594段
+u1Z8BsNaQ    10.5281/zenodo.24804072   AI Agent记忆连续性工具包
+uncBlR2v5    10.5281/zenodo.24804078   AI产出验收卡30张
+u9njgfA7d    10.5281/zenodo.24804087   免费领：样张3张
+uHDqw3lc4    10.5281/zenodo.24804095   承诺账本
+uvYPQCUpU    10.5281/zenodo.24804104   AI上架前巡检清单
+urGXKwGqo    10.5281/zenodo.24804115   输的账
+uIl9jPgMO    10.5281/zenodo.24804121   判据服务·额度包
+u2NHDuTp     10.5281/zenodo.24804130   判据服务·体验装
