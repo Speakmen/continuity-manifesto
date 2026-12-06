@@ -1,5 +1,5 @@
 # 商品 → Zenodo DOI 映射（2026-12-04 由 Zenodo API 逐件核对 url_key 得到，不是猜的）
-uPlanpDPcu4  10.5281/zenodo.24367781   判据手册13篇（早前登记，未重复）
+uPlanpDPcu4 24889677  # 判据手册13篇（补跑，2026-12-06）
 u7pMEMyw     10.5281/zenodo.24804043   AI产出验收资料包
 u7pEcgYy8    10.5281/zenodo.24804048   AI判据服务（MCP+REST）
 uUr3uM40x    10.5281/zenodo.24804054   AI发布前自检Skill
