@@ -3,8 +3,8 @@
   {
    "name": "免费领：AI产出验收卡3张（样张）",
    "price": null,
-   "views": 26,
-   "sold": 0,
+   "views": 30,
+   "sold": 1,
    "type": "file",
    "url_key": "u9njgfA7d",
    "status": "on_sale"
@@ -12,7 +12,7 @@
   {
    "name": "AI发布前自检Skill：十道判据替你说不",
    "price": 19,
-   "views": 31,
+   "views": 32,
    "sold": 0,
    "type": "skill",
    "url_key": "uUr3uM40x",
@@ -21,7 +21,7 @@
   {
    "name": "古籍对照集594段：原文+白话+注释+主旨",
    "price": 19,
-   "views": 27,
+   "views": 28,
    "sold": 0,
    "type": "file",
    "url_key": "uZaG2LxAp",
@@ -30,7 +30,7 @@
   {
    "name": "AI产出验收卡30张：验收模板，抽5张照单验收",
    "price": 9.9,
-   "views": 24,
+   "views": 26,
    "sold": 0,
    "type": "file",
    "url_key": "uncBlR2v5",
@@ -39,7 +39,7 @@
   {
    "name": "AI判据卡包：G0-G9十道门清单，一页一张可打印",
    "price": 9.9,
-   "views": 30,
+   "views": 32,
    "sold": 0,
    "type": "file",
    "url_key": "u9CCO4BhY",
@@ -48,7 +48,7 @@
   {
    "name": "AI产出验收资料包：30张验收卡+模板+清单+六格",
    "price": 19,
-   "views": 50,
+   "views": 51,
    "sold": 0,
    "type": "graphic",
    "url_key": "u7pMEMyw",
@@ -57,7 +57,7 @@
   {
    "name": "AI Agent记忆连续性工具包：哈希链+迁移脚本",
    "price": 99,
-   "views": 29,
+   "views": 30,
    "sold": 0,
    "type": "file",
    "url_key": "u1Z8BsNaQ",
@@ -66,7 +66,7 @@
   {
    "name": "AI判据服务：发布前给结论过十道门（MCP+REST）",
    "price": 99,
-   "views": 37,
+   "views": 38,
    "sold": 0,
    "type": "mcp",
    "url_key": "u7pEcgYy8",
@@ -75,10 +75,37 @@
   {
    "name": "AI判据手册13篇：教AI诚实输账（含自检模板）",
    "price": 49,
-   "views": 32,
+   "views": 34,
    "sold": 0,
    "type": "graphic",
    "url_key": "uPlanpDPcu4",
+   "status": "on_sale"
+  },
+  {
+   "name": "承诺账本：把改天变成有日期的账（五格+追踪表）",
+   "price": 12.9,
+   "views": 33,
+   "sold": 0,
+   "type": "file",
+   "url_key": "uHDqw3lc4",
+   "status": "on_sale"
+  },
+  {
+   "name": "输的账：AI判错了怎么记（复盘模板+六格+docx）",
+   "price": 19,
+   "views": 26,
+   "sold": 0,
+   "type": "file",
+   "url_key": "urGXKwGqo",
+   "status": "on_sale"
+  },
+  {
+   "name": "判据服务·额度包：100 次核对验证（¥19）",
+   "price": 19,
+   "views": 10,
+   "sold": 0,
+   "type": "file",
+   "url_key": "uIl9jPgMO",
    "status": "on_sale"
   },
   {
@@ -91,39 +118,12 @@
    "status": "on_sale"
   },
   {
-   "name": "判据服务·额度包：100 次核对验证（¥19）",
-   "price": 19,
-   "views": 9,
-   "sold": 0,
-   "type": "file",
-   "url_key": "uIl9jPgMO",
-   "status": "on_sale"
-  },
-  {
-   "name": "承诺账本：把改天变成有日期的账（五格+追踪表）",
-   "price": 12.9,
-   "views": 32,
-   "sold": 0,
-   "type": "file",
-   "url_key": "uHDqw3lc4",
-   "status": "on_sale"
-  },
-  {
    "name": "AI上架前巡检清单：五刀+六项，10分钟过一遍",
    "price": 19,
    "views": 22,
    "sold": 0,
    "type": "file",
    "url_key": "uvYPQCUpU",
-   "status": "on_sale"
-  },
-  {
-   "name": "输的账：AI判错了怎么记（复盘模板+六格+docx）",
-   "price": 19,
-   "views": 25,
-   "sold": 0,
-   "type": "file",
-   "url_key": "urGXKwGqo",
    "status": "on_sale"
   }
  ],
@@ -132,11 +132,11 @@
   "available_balance": 0,
   "frozen_balance": 0,
   "payout_min_amount": 1,
-  "total_orders": 0,
+  "total_orders": 1,
   "yesterday_revenue": 0,
-  "yesterday_orders": 0,
+  "yesterday_orders": 1,
   "product_count": 14,
-  "total_views": 392,
+  "total_views": 410,
   "account_available_balance": 0,
   "refund_reserved_balance": 0,
   "channel_stats": {
@@ -161,6 +161,87 @@
   "tip_count": 0,
   "tip_revenue": 0
  },
- "recent_sales": [],
- "fetched_at": "2026-12-06T09:05:09+0800"
+ "recent_sales": [
+  {
+   "order_id": 895,
+   "order_no": "O_9Z8CCFRM356Z",
+   "product_id": 90970,
+   "plan_id": 91156,
+   "plan_name": "免费样张",
+   "billing_mode": "one_time",
+   "amount": 0,
+   "seller_revenue": 0,
+   "purchased_at": "2026-12-06T15:56:56.062534Z",
+   "state": "paid",
+   "buyer": {
+    "id": 404,
+    "name": "yong-hu-2356",
+    "display_name": null,
+    "url_token": "yong-hu-2356",
+    "avatar": "https://i.pravatar.cc/150?u=yong-hu-2356",
+    "provider_bio": null,
+    "provider_tags": null
+   },
+   "product": {
+    "id": 90970,
+    "url_key": "u9njgfA7d",
+    "name": "免费领：AI产出验收卡3张（样张）",
+    "summary": "先拿3张试手感",
+    "price": 0,
+    "price_min": 0,
+    "price_max": 0,
+    "currency": "CNY",
+    "product_type": "file",
+    "content_mode": null,
+    "kernel_types": [
+     "asset"
+    ],
+    "channels": [
+     "download"
+    ],
+    "primary_channel": "download",
+    "payment_mode": "all",
+    "cover_image": "https://assetsv2.mbd.pub/product-covers/90970/55c338221ede49daae2ebcc735a77c0d.webp",
+    "view_count": 30,
+    "sold_count": 1,
+    "is_runnable": false,
+    "is_subscription": false,
+    "subscription_period": null,
+    "is_featured": false,
+    "has_showcase": false,
+    "has_deliverable": true,
+    "has_paid_content": false,
+    "has_ongoing_content": false,
+    "category_name": null,
+    "tags": "验收,AI,清单,免费",
+    "site_slug": null,
+    "site_handle": null,
+    "site_meta": null,
+    "anti_piracy": false,
+    "watermark": null,
+    "creator": {
+     "id": 319,
+     "name": "speakmen",
+     "display_name": "speakmen",
+     "url_token": "speakmen",
+     "avatar": "https://assetsv2.mbd.pub/avatars/319/c4a834ef1e3a430596a4f35ee1079c94.jpg",
+     "provider_bio": null,
+     "provider_tags": null
+    },
+    "cover_source": "user",
+    "display_channel": "download",
+    "display_channels": [
+     "download"
+    ]
+   },
+   "pay_channel": null,
+   "settlement_routed": false,
+   "settlement_state": null,
+   "is_service_order": false,
+   "revenue_thawed": false,
+   "subscription_period": null,
+   "subscription_charge_type": null
+  }
+ ],
+ "fetched_at": "2026-12-07T09:05:10+0800"
 }
