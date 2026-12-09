@@ -3,7 +3,7 @@
   {
    "name": "免费领：AI产出验收卡3张（样张）",
    "price": null,
-   "views": 33,
+   "views": 34,
    "sold": 1,
    "type": "file",
    "url_key": "u9njgfA7d",
@@ -12,7 +12,7 @@
   {
    "name": "AI发布前自检Skill：十道判据替你说不",
    "price": 19,
-   "views": 34,
+   "views": 35,
    "sold": 0,
    "type": "skill",
    "url_key": "uUr3uM40x",
@@ -21,7 +21,7 @@
   {
    "name": "古籍对照集594段：原文+白话+注释+主旨",
    "price": 19,
-   "views": 30,
+   "views": 31,
    "sold": 0,
    "type": "file",
    "url_key": "uZaG2LxAp",
@@ -30,7 +30,7 @@
   {
    "name": "AI产出验收卡30张：验收模板，抽5张照单验收",
    "price": 9.9,
-   "views": 27,
+   "views": 28,
    "sold": 0,
    "type": "file",
    "url_key": "uncBlR2v5",
@@ -39,7 +39,7 @@
   {
    "name": "AI判据卡包：G0-G9十道门清单，一页一张可打印",
    "price": 9.9,
-   "views": 33,
+   "views": 34,
    "sold": 0,
    "type": "file",
    "url_key": "u9CCO4BhY",
@@ -48,7 +48,7 @@
   {
    "name": "AI产出验收资料包：30张验收卡+模板+清单+六格",
    "price": 19,
-   "views": 53,
+   "views": 54,
    "sold": 0,
    "type": "graphic",
    "url_key": "u7pMEMyw",
@@ -57,7 +57,7 @@
   {
    "name": "AI Agent记忆连续性工具包：哈希链+迁移脚本",
    "price": 99,
-   "views": 32,
+   "views": 33,
    "sold": 0,
    "type": "file",
    "url_key": "u1Z8BsNaQ",
@@ -66,7 +66,7 @@
   {
    "name": "AI判据服务：发布前给结论过十道门（MCP+REST）",
    "price": 99,
-   "views": 40,
+   "views": 42,
    "sold": 0,
    "type": "mcp",
    "url_key": "u7pEcgYy8",
@@ -75,16 +75,25 @@
   {
    "name": "AI判据手册13篇：教AI诚实输账（含自检模板）",
    "price": 49,
-   "views": 35,
+   "views": 36,
    "sold": 0,
    "type": "graphic",
    "url_key": "uPlanpDPcu4",
    "status": "on_sale"
   },
   {
+   "name": "litellm 实测：记账准到 12 位，但裸用 SDK 的预算闸不拦",
+   "price": 9.9,
+   "views": 1,
+   "sold": 0,
+   "type": "file",
+   "url_key": "uE1qS6xV",
+   "status": "on_sale"
+  },
+  {
    "name": "uv vs pip 中文实测：冷缓存 2-4x、热缓存 100x+（附可复跑脚本）",
    "price": 12.9,
-   "views": 1,
+   "views": 2,
    "sold": 0,
    "type": "file",
    "url_key": "uF9lF7zu",
@@ -93,7 +102,7 @@
   {
    "name": "承诺账本：把改天变成有日期的账（五格+追踪表）",
    "price": 12.9,
-   "views": 34,
+   "views": 35,
    "sold": 0,
    "type": "file",
    "url_key": "uHDqw3lc4",
@@ -144,8 +153,8 @@
   "total_orders": 1,
   "yesterday_revenue": 0,
   "yesterday_orders": 0,
-  "product_count": 16,
-  "total_views": 428,
+  "product_count": 17,
+  "total_views": 441,
   "account_available_balance": 0,
   "refund_reserved_balance": 0,
   "channel_stats": {
@@ -211,7 +220,7 @@
     "primary_channel": "download",
     "payment_mode": "all",
     "cover_image": "https://assetsv2.mbd.pub/product-covers/90970/55c338221ede49daae2ebcc735a77c0d.webp",
-    "view_count": 33,
+    "view_count": 34,
     "sold_count": 1,
     "is_runnable": false,
     "is_subscription": false,
@@ -249,8 +258,11 @@
    "is_service_order": false,
    "revenue_thawed": false,
    "subscription_period": null,
-   "subscription_charge_type": null
+   "subscription_charge_type": null,
+   "buyer_questions": [],
+   "buyer_answers": [],
+   "buyer_answers_submitted_at": null
   }
  ],
- "fetched_at": "2026-12-08T09:05:11+0800"
+ "fetched_at": "2026-12-09T09:05:10+0800"
 }
