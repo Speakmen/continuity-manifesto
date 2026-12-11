@@ -15,5 +15,15 @@
     "soul-schema/0.1",
     "soul-schema/0.2"
   ],
-  "ceramic_stream": "pending_testnet_recovery"
+  "ceramic_stream": "pending_testnet_recovery",
+  "registry_root": "sha256:c324d35676eaa5f4f9c22145bad11d232ea05888c25b6ad12e69cc546fc7fa46",
+  "registry_entries": 9,
+  "registry_version": "1.6.0",
+  "last_mainnet_anchor": {},
+  "updated_at": "2026-12-11T16:34:10.804791+00:00",
+  "generated_by": "publish-continuity.yml (rebuilt 2026-12-12, self-contained)",
+  "source_files": [
+    "registry.json",
+    "soul.json"
+  ]
 }
