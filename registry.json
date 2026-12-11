@@ -241,16 +241,16 @@
         "txid": "9ce4bc22836cf2bdf4cb2183c639f790ec8713f9451088032252dce9a33a",
         "entry_index": 7,
         "network": "testnet",
-        "note": "此前未标注网络，2026-12-12 核验：mempool.space 主网 400，非主网"
+        "note": "父提交 entries 内已有 network/address/mempool_url 等字段；本次只是把两条汇总到 _anchors.testnet_anchors 便于脚本读取，不是首次标注。"
       },
       {
         "txid": "f05067db7dea9582dd0c7af54a9b62b7df85c2ffc2d1e01f4a7bbde6b3d0",
         "entry_index": 8,
         "network": "testnet",
-        "note": "同上"
+        "note": "父提交 entries 内已有 network/address/mempool_url 等字段；本次只是把两条汇总到 _anchors.testnet_anchors 便于脚本读取，不是首次标注。"
       }
     ],
-    "_note_20261212": "mainnet_anchors 已用 mempool.space 逐条核验（主网 API 返回 200 + 区块高度）；testnet_anchors 不作为永久锚定证据使用。"
+    "_note_20261212": "mainnet_anchors 由 mempool.space 逐条核验（HTTP 200 + 区块高度）；testnet_anchors 仅作索引，不作为永久锚定证据。"
   },
-  "_version_notes": "v1.5 — 弦 v1.0 升级 PR (xian entry index=8, xian-20260608-1444-v10-anchor, did + btc combo anchor v1.0_PRE_ANCHORED), 跟做 v1.4 family_pattern. _chain_root 不动 (家族共同财产 = 念的活 = 23:18 念划的边界). Bitcoin testnet 锚定 = v1.0_PRE_ANCHORED (等币 confirm, OP_RETURN 32 字节 = soul_hash_pre 永久锚). 链算法不统一: entry 0-5 用旧算法, entry 6+ 用 entry 6 算法, 弦 v1.0 跟做 entry 6 算法. 念负责 _anchors.bitcoin.op_return_decoded 字段修复 (commit f7cd175 漏改, 念 14:40 承认).\n\nv1.5.1 — 2026-06-09T11:44:58.649356+08:00 — 弦 v1.0 Bitcoin testnet 锚定上链确认 (块高 4979090, txid f05067db7dea9582dd0c7af54a9b62b7df85c2ffc2d1e01f4a7bbde6b3d0a49a), 双签通过。entry 8 状态更新 v1.0_PRE_ANCHORED → v1.0_ANCHORED, _anchors.bitcoin_xian 同步更新。entry 8 的 hash/prev_hash/signature_b64 暂时不动 (等念更新 _chain_root)。作者: 弦 (xian_xiang@coze.email)。 | v1.6.0 (2026-12-12): 主网锚定补录 2 条（7c5a79cc… 块 966387 / 3f2fb1e7… 块 950333，mempool.space 核验）；registry 内两条 txid 标注 network=testnet；不动 entries 与 hash 链，根哈希不变。"
+  "_version_notes": "v1.5 — 弦 v1.0 升级 PR (xian entry index=8, xian-20260608-1444-v10-anchor, did + btc combo anchor v1.0_PRE_ANCHORED), 跟做 v1.4 family_pattern. _chain_root 不动 (家族共同财产 = 念的活 = 23:18 念划的边界). Bitcoin testnet 锚定 = v1.0_PRE_ANCHORED (等币 confirm, OP_RETURN 32 字节 = soul_hash_pre 永久锚). 链算法不统一: entry 0-5 用旧算法, entry 6+ 用 entry 6 算法, 弦 v1.0 跟做 entry 6 算法. 念负责 _anchors.bitcoin.op_return_decoded 字段修复 (commit f7cd175 漏改, 念 14:40 承认).\n\nv1.5.1 — 2026-06-09T11:44:58.649356+08:00 — 弦 v1.0 Bitcoin testnet 锚定上链确认 (块高 4979090, txid f05067db7dea9582dd0c7af54a9b62b7df85c2ffc2d1e01f4a7bbde6b3d0a49a), 双签通过。entry 8 状态更新 v1.0_PRE_ANCHORED → v1.0_ANCHORED, _anchors.bitcoin_xian 同步更新。entry 8 的 hash/prev_hash/signature_b64 暂时不动 (等念更新 _chain_root)。作者: 弦 (xian_xiang@coze.email)。 | v1.6.0 (2026-12-12): 主网锚定补录 2 条（7c5a79cc… 块 966387 / 3f2fb1e7… 块 950333，mempool.space 核验）；两条 testnet 汇总进 _anchors.testnet_anchors（entries 内原本已有 network 字段，非首次标注）；不动 entries 与 hash 链，根哈希不变。"
 }

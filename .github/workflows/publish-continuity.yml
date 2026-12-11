@@ -35,7 +35,8 @@ jobs:
           except Exception:
               old = {}
           root = (reg.get('_chain_root') or {}).get('current_root')
-          mainnet = ((reg.get('_anchors') or {}).get('mainnet') or [{}])
+          anchors = (reg.get('_anchors') or {})
+          mainnet = (anchors.get('mainnet_anchors') or anchors.get('mainnet') or [{}])
           out = dict(old)
           out.update({
               'protocol_version': old.get('protocol_version', 'continuity/0.1'),
