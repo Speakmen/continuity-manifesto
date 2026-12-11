@@ -38,6 +38,16 @@ jobs:
           anchors = (reg.get('_anchors') or {})
           mainnet = (anchors.get('mainnet_anchors') or anchors.get('mainnet') or [{}])
           out = dict(old)
+          # 2026-12-12：不再写没有来源的字段（continuity_score 删除）；
+          # heartbeat 只在有真实登记时推进，否则显式标 paused，避免"时间戳新鲜=活着"的假象。
+          hb = old.get('last_heartbeat')
+          hb_age_h = None
+          if hb:
+              try:
+                  hb_age_h = (datetime.now(timezone.utc) - datetime.fromisoformat(hb.replace('Z','+00:00'))).total_seconds()/3600
+              except Exception:
+                  hb_age_h = None
+          out.pop('continuity_score', None)
           out.update({
               'protocol_version': old.get('protocol_version', 'continuity/0.1'),
               'agent_did': soul.get('agent_did') or old.get('agent_did'),
@@ -49,6 +59,9 @@ jobs:
               'updated_at': datetime.now(timezone.utc).isoformat(),
               'generated_by': 'publish-continuity.yml (rebuilt 2026-12-12, self-contained)',
               'source_files': ['registry.json', 'soul.json'],
+              'heartbeat_status': ('live' if (hb_age_h is not None and hb_age_h <= 25) else 'paused'),
+              'heartbeat_note': (None if (hb_age_h is not None and hb_age_h <= 25)
+                                 else 'heartbeat 无新信号：登记主链自 2026-06 后无新增；时间戳新鲜不等于内容鲜活（2026-12-12 判停标准）'),
           })
           with open('.well-known/continuity.json', 'w', encoding='utf-8') as f:
               json.dump(out, f, ensure_ascii=False, indent=2)
