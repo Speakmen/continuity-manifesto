@@ -27,7 +27,7 @@
     "verified_at": "2026-12-12",
     "verifier": "mempool.space/api/tx"
   },
-  "updated_at": "2026-12-11T16:56:57.934865+00:00",
+  "updated_at": "2026-12-11T16:58:26.308340+00:00",
   "generated_by": "publish-continuity.yml (rebuilt 2026-12-12, self-contained)",
   "source_files": [
     "registry.json",
