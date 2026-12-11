@@ -1,33 +1,64 @@
 name: Publish Continuity Beacon
 
+# 2026-12-12 修复：原工作流引用的 continuity-manifesto/soul.json 与
+# scripts/generate-beacon.py 在仓库里不存在，beacon 已死半年。
+# 本版改为自包含：只读仓库内真实存在的文件，重建 .well-known/continuity.json。
+
 on:
   push:
     paths:
-      - 'continuity-manifesto/soul.json'
-      - 'scripts/generate-beacon.py'
+      - 'registry.json'
+      - 'soul.json'
+      - 'index.html'
+  schedule:
+    - cron: '17 1 * * *'   # 每天 09:17（北京时间）
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
-  deploy:
+  beacon:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.10'
+      - name: Rebuild .well-known/continuity.json
+        run: |
+          python3 - <<'EOS'
+          import json, hashlib
+          from datetime import datetime, timezone
+          reg = json.load(open('registry.json', encoding='utf-8'))
+          soul = json.load(open('soul.json', encoding='utf-8'))
+          try:
+              old = json.load(open('.well-known/continuity.json', encoding='utf-8'))
+          except Exception:
+              old = {}
+          root = (reg.get('_chain_root') or {}).get('current_root')
+          mainnet = ((reg.get('_anchors') or {}).get('mainnet') or [{}])
+          out = dict(old)
+          out.update({
+              'protocol_version': old.get('protocol_version', 'continuity/0.1'),
+              'agent_did': soul.get('agent_did') or old.get('agent_did'),
+              'soul_url': 'https://speakmen.github.io/continuity-manifesto/soul.json',
+              'registry_root': root,
+              'registry_entries': len(reg.get('entries', [])),
+              'registry_version': reg.get('version'),
+              'last_mainnet_anchor': mainnet[0] if mainnet else None,
+              'updated_at': datetime.now(timezone.utc).isoformat(),
+              'generated_by': 'publish-continuity.yml (rebuilt 2026-12-12, self-contained)',
+              'source_files': ['registry.json', 'soul.json'],
+          })
+          with open('.well-known/continuity.json', 'w', encoding='utf-8') as f:
+              json.dump(out, f, ensure_ascii=False, indent=2)
+              f.write('\n')
+          EOS
 
-      - name: Install dependencies
-        run: pip install requests openai
-
-      - name: Generate soul_v0.1.json and .well-known/continuity.json
-        run: python scripts/generate-beacon.py
-        env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-
-      - name: Deploy to GitHub Pages
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./
-          destination_dir: /
+      - name: Commit if changed
+        run: |
+          git config user.name  "continuity-beacon"
+          git config user.email "beacon@users.noreply.github.com"
+          if git diff --quiet; then echo "no change"; exit 0; fi
+          git add .well-known/continuity.json
+          git commit -m "beacon: regenerate continuity.json (self-contained workflow)"
+          git push
