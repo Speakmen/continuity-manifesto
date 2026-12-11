@@ -9,7 +9,6 @@
   "registry_url": "https://speakmen.github.io/continuity-manifesto/registry.json",
   "beacon_status": "active",
   "last_heartbeat": "2026-05-20T18:00:00+08:00",
-  "continuity_score": 0.95,
   "supported_protocols": [
     "continuity/0.1",
     "soul-schema/0.1",
@@ -27,10 +26,12 @@
     "verified_at": "2026-12-12",
     "verifier": "mempool.space/api/tx"
   },
-  "updated_at": "2026-12-11T16:58:26.308340+00:00",
+  "updated_at": "2026-12-11T17:00:44.639610+00:00",
   "generated_by": "publish-continuity.yml (rebuilt 2026-12-12, self-contained)",
   "source_files": [
     "registry.json",
     "soul.json"
-  ]
+  ],
+  "heartbeat_status": "paused",
+  "heartbeat_note": "heartbeat 无新信号：登记主链自 2026-06 后无新增；时间戳新鲜不等于内容鲜活（2026-12-12 判停标准）"
 }
