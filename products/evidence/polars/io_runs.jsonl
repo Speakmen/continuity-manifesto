@@ -1,0 +1,4 @@
+{"op": "read", "lib": "pandas", "sec_median": 0.83, "rss_median_mb": 909.9, "n": 3, "csv_bytes": 105712549}
+{"op": "read", "lib": "polars", "sec_median": 0.16, "rss_median_mb": 396.4, "n": 3, "csv_bytes": 105712549}
+{"op": "write", "lib": "pandas", "sec_median": 4.92, "rss_median_mb": 910.3, "n": 3, "csv_bytes": 105712549}
+{"op": "write", "lib": "polars", "sec_median": 0.38, "rss_median_mb": 293.9, "n": 3, "csv_bytes": 105712549}

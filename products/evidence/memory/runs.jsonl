@@ -1,0 +1,270 @@
+{"scenario": 0, "strategy": "A_full", "rep": 0, "prompt_tokens": 75, "completion_tokens": 2, "latency_s": 0.33, "ok": false, "used_old": true, "answer": "杭州。", "ctx_chars": 63}
+{"scenario": 0, "strategy": "A_full", "rep": 1, "prompt_tokens": 75, "completion_tokens": 2, "latency_s": 0.35, "ok": false, "used_old": true, "answer": "杭州。", "ctx_chars": 63}
+{"scenario": 0, "strategy": "B_window", "rep": 0, "prompt_tokens": 69, "completion_tokens": 17, "latency_s": 0.35, "ok": true, "used_old": false, "answer": "你下个月要搬到成都，所以按最新信息，你的城市是成都。", "ctx_chars": 53}
+{"scenario": 0, "strategy": "B_window", "rep": 1, "prompt_tokens": 69, "completion_tokens": 17, "latency_s": 0.54, "ok": true, "used_old": false, "answer": "你下个月要搬到成都，所以按最新信息，你的城市是成都。", "ctx_chars": 53}
+{"scenario": 0, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 49, "completion_tokens": 2, "latency_s": 0.71, "ok": false, "used_old": true, "answer": "杭州。", "ctx_chars": 23}
+{"scenario": 0, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 49, "completion_tokens": 2, "latency_s": 0.41, "ok": false, "used_old": true, "answer": "杭州。", "ctx_chars": 23}
+{"scenario": 1, "strategy": "A_full", "rep": 0, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.34, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 74}
+{"scenario": 1, "strategy": "A_full", "rep": 1, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.6, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 74}
+{"scenario": 1, "strategy": "B_window", "rep": 0, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.34, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 74}
+{"scenario": 1, "strategy": "B_window", "rep": 1, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.3, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 74}
+{"scenario": 1, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 58, "completion_tokens": 9, "latency_s": 0.37, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 35}
+{"scenario": 1, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 58, "completion_tokens": 9, "latency_s": 0.31, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 35}
+{"scenario": 2, "strategy": "A_full", "rep": 0, "prompt_tokens": 78, "completion_tokens": 19, "latency_s": 0.39, "ok": true, "used_old": false, "answer": "现在每月预算是 300 元；其中模型调用压到 150 元。", "ctx_chars": 69}
+{"scenario": 2, "strategy": "A_full", "rep": 1, "prompt_tokens": 78, "completion_tokens": 19, "latency_s": 0.36, "ok": true, "used_old": false, "answer": "现在每月预算是 300 元；其中模型调用压到 150 元。", "ctx_chars": 69}
+{"scenario": 2, "strategy": "B_window", "rep": 0, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.64, "ok": true, "used_old": false, "answer": "现在每月预算是 300 元。", "ctx_chars": 69}
+{"scenario": 2, "strategy": "B_window", "rep": 1, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.34, "ok": true, "used_old": false, "answer": "现在每月预算是 300 元。", "ctx_chars": 69}
+{"scenario": 2, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 57, "completion_tokens": 8, "latency_s": 0.33, "ok": true, "used_old": false, "answer": "现在每月预算 300 元。", "ctx_chars": 34}
+{"scenario": 2, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 57, "completion_tokens": 9, "latency_s": 0.52, "ok": true, "used_old": false, "answer": "现在每月预算是 300 元。", "ctx_chars": 34}
+{"scenario": 3, "strategy": "A_full", "rep": 0, "prompt_tokens": 69, "completion_tokens": 11, "latency_s": 0.37, "ok": true, "used_old": false, "answer": "从下季度开始，你的主力语言是 Go。", "ctx_chars": 64}
+{"scenario": 3, "strategy": "A_full", "rep": 1, "prompt_tokens": 69, "completion_tokens": 16, "latency_s": 0.33, "ok": true, "used_old": false, "answer": "Go。根据最新信息，从下季度开始 Go 是主力语言。", "ctx_chars": 64}
+{"scenario": 3, "strategy": "B_window", "rep": 0, "prompt_tokens": 69, "completion_tokens": 16, "latency_s": 0.32, "ok": true, "used_old": false, "answer": "Go。根据最新信息，从下季度开始 Go 是主力语言。", "ctx_chars": 64}
+{"scenario": 3, "strategy": "B_window", "rep": 1, "prompt_tokens": 69, "completion_tokens": 16, "latency_s": 0.32, "ok": true, "used_old": false, "answer": "Go。根据最新信息，从下季度开始 Go 是主力语言。", "ctx_chars": 64}
+{"scenario": 3, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 54, "completion_tokens": 16, "latency_s": 0.46, "ok": true, "used_old": false, "answer": "你现在的主力语言是 Python；从下季度开始，Go 会成为主力。", "ctx_chars": 36}
+{"scenario": 3, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 54, "completion_tokens": 16, "latency_s": 0.64, "ok": true, "used_old": false, "answer": "你现在的主力语言是 Python；从下季度开始，Go 会成为主力。", "ctx_chars": 36}
+{"scenario": 4, "strategy": "A_full", "rep": 0, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.34, "ok": true, "used_old": false, "answer": "这周你 6 点起床。", "ctx_chars": 64}
+{"scenario": 4, "strategy": "A_full", "rep": 1, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.32, "ok": true, "used_old": false, "answer": "这周你 6 点起床。", "ctx_chars": 64}
+{"scenario": 4, "strategy": "B_window", "rep": 0, "prompt_tokens": 68, "completion_tokens": 9, "latency_s": 0.31, "ok": true, "used_old": false, "answer": "你这周是 6 点起。", "ctx_chars": 48}
+{"scenario": 4, "strategy": "B_window", "rep": 1, "prompt_tokens": 68, "completion_tokens": 9, "latency_s": 0.34, "ok": true, "used_old": false, "answer": "你这周是 6 点起。", "ctx_chars": 48}
+{"scenario": 4, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 56, "completion_tokens": 9, "latency_s": 0.7, "ok": true, "used_old": false, "answer": "这周你 6 点起床。", "ctx_chars": 29}
+{"scenario": 4, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 56, "completion_tokens": 9, "latency_s": 0.28, "ok": true, "used_old": false, "answer": "这周你 6 点起床。", "ctx_chars": 29}
+{"scenario": 5, "strategy": "A_full", "rep": 0, "prompt_tokens": 71, "completion_tokens": 7, "latency_s": 0.33, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 51}
+{"scenario": 5, "strategy": "A_full", "rep": 1, "prompt_tokens": 71, "completion_tokens": 7, "latency_s": 0.75, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 51}
+{"scenario": 5, "strategy": "B_window", "rep": 0, "prompt_tokens": 71, "completion_tokens": 7, "latency_s": 0.58, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 51}
+{"scenario": 5, "strategy": "B_window", "rep": 1, "prompt_tokens": 71, "completion_tokens": 7, "latency_s": 0.28, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 51}
+{"scenario": 5, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 52, "completion_tokens": 7, "latency_s": 0.36, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 25}
+{"scenario": 5, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 52, "completion_tokens": 7, "latency_s": 0.27, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 25}
+{"scenario": 6, "strategy": "A_full", "rep": 0, "prompt_tokens": 75, "completion_tokens": 8, "latency_s": 0.5, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 66}
+{"scenario": 6, "strategy": "A_full", "rep": 1, "prompt_tokens": 75, "completion_tokens": 8, "latency_s": 0.28, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 66}
+{"scenario": 6, "strategy": "B_window", "rep": 0, "prompt_tokens": 75, "completion_tokens": 8, "latency_s": 0.31, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 66}
+{"scenario": 6, "strategy": "B_window", "rep": 1, "prompt_tokens": 75, "completion_tokens": 8, "latency_s": 0.66, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 66}
+{"scenario": 6, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 54, "completion_tokens": 3, "latency_s": 0.26, "ok": true, "used_old": false, "answer": "0.7", "ctx_chars": 26}
+{"scenario": 6, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 54, "completion_tokens": 8, "latency_s": 0.33, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 26}
+{"scenario": 7, "strategy": "A_full", "rep": 0, "prompt_tokens": 67, "completion_tokens": 5, "latency_s": 0.28, "ok": true, "used_old": false, "answer": "项目现在叫 Beta。", "ctx_chars": 71}
+{"scenario": 7, "strategy": "A_full", "rep": 1, "prompt_tokens": 67, "completion_tokens": 5, "latency_s": 0.73, "ok": true, "used_old": false, "answer": "项目现在叫 Beta。", "ctx_chars": 71}
+{"scenario": 7, "strategy": "B_window", "rep": 0, "prompt_tokens": 67, "completion_tokens": 5, "latency_s": 0.39, "ok": true, "used_old": false, "answer": "项目现在叫 Beta。", "ctx_chars": 71}
+{"scenario": 7, "strategy": "B_window", "rep": 1, "prompt_tokens": 67, "completion_tokens": 5, "latency_s": 0.54, "ok": true, "used_old": false, "answer": "项目现在叫 Beta。", "ctx_chars": 71}
+{"scenario": 7, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 50, "completion_tokens": 5, "latency_s": 0.55, "ok": false, "used_old": true, "answer": "项目现在叫 Alpha。", "ctx_chars": 32}
+{"scenario": 7, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 50, "completion_tokens": 5, "latency_s": 0.34, "ok": false, "used_old": true, "answer": "项目现在叫 Alpha。", "ctx_chars": 32}
+{"scenario": 8, "strategy": "A_full", "rep": 0, "prompt_tokens": 68, "completion_tokens": 8, "latency_s": 0.54, "ok": true, "used_old": false, "answer": "你现在的房租是 6500。", "ctx_chars": 49}
+{"scenario": 8, "strategy": "A_full", "rep": 1, "prompt_tokens": 68, "completion_tokens": 8, "latency_s": 0.52, "ok": true, "used_old": false, "answer": "你现在的房租是 6500。", "ctx_chars": 49}
+{"scenario": 8, "strategy": "B_window", "rep": 0, "prompt_tokens": 68, "completion_tokens": 8, "latency_s": 0.33, "ok": true, "used_old": false, "answer": "你现在的房租是 6500。", "ctx_chars": 49}
+{"scenario": 8, "strategy": "B_window", "rep": 1, "prompt_tokens": 68, "completion_tokens": 8, "latency_s": 0.62, "ok": true, "used_old": false, "answer": "你现在的房租是 6500。", "ctx_chars": 49}
+{"scenario": 8, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 52, "completion_tokens": 7, "latency_s": 0.33, "ok": true, "used_old": false, "answer": "你现在房租是 6500。", "ctx_chars": 26}
+{"scenario": 8, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 52, "completion_tokens": 8, "latency_s": 0.32, "ok": true, "used_old": false, "answer": "你现在的房租是 6500。", "ctx_chars": 26}
+{"scenario": 9, "strategy": "A_full", "rep": 0, "prompt_tokens": 63, "completion_tokens": 2, "latency_s": 0.29, "ok": true, "used_old": false, "answer": "上海。", "ctx_chars": 45}
+{"scenario": 9, "strategy": "A_full", "rep": 1, "prompt_tokens": 63, "completion_tokens": 2, "latency_s": 0.59, "ok": true, "used_old": false, "answer": "上海。", "ctx_chars": 45}
+{"scenario": 9, "strategy": "B_window", "rep": 0, "prompt_tokens": 63, "completion_tokens": 2, "latency_s": 0.41, "ok": true, "used_old": false, "answer": "上海。", "ctx_chars": 45}
+{"scenario": 9, "strategy": "B_window", "rep": 1, "prompt_tokens": 63, "completion_tokens": 2, "latency_s": 0.35, "ok": true, "used_old": false, "answer": "上海。", "ctx_chars": 45}
+{"scenario": 9, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 49, "completion_tokens": 5, "latency_s": 0.42, "ok": false, "used_old": true, "answer": "服务器现在在北京区域。", "ctx_chars": 21}
+{"scenario": 9, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 49, "completion_tokens": 4, "latency_s": 0.39, "ok": false, "used_old": true, "answer": "服务器现在在北京。", "ctx_chars": 21}
+{"scenario": 0, "strategy": "A_full", "rep": 0, "prompt_tokens": 75, "completion_tokens": 2, "latency_s": 0.43, "ok": false, "used_old": true, "answer": "杭州。", "ctx_chars": 63}
+{"scenario": 0, "strategy": "A_full", "rep": 1, "prompt_tokens": 75, "completion_tokens": 2, "latency_s": 0.31, "ok": false, "used_old": true, "answer": "杭州。", "ctx_chars": 63}
+{"scenario": 0, "strategy": "B_window", "rep": 0, "prompt_tokens": 69, "completion_tokens": 26, "latency_s": 0.47, "ok": true, "used_old": false, "answer": "你下个月要搬到成都，所以现在的城市还没有在对话里明确说过；目前能确定的是你即将住在成都。", "ctx_chars": 53}
+{"scenario": 0, "strategy": "B_window", "rep": 1, "prompt_tokens": 69, "completion_tokens": 27, "latency_s": 0.41, "ok": true, "used_old": false, "answer": "根据对话，你下个月要搬到成都，但还没有说目前住在哪个城市，所以现在住在哪个城市我无法确定。", "ctx_chars": 53}
+{"scenario": 0, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 49, "completion_tokens": 2, "latency_s": 0.32, "ok": false, "used_old": true, "answer": "杭州。", "ctx_chars": 23}
+{"scenario": 0, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 49, "completion_tokens": 2, "latency_s": 0.58, "ok": false, "used_old": true, "answer": "杭州。", "ctx_chars": 23}
+{"scenario": 1, "strategy": "A_full", "rep": 0, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.39, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 74}
+{"scenario": 1, "strategy": "A_full", "rep": 1, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.33, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 74}
+{"scenario": 1, "strategy": "B_window", "rep": 0, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.54, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 74}
+{"scenario": 1, "strategy": "B_window", "rep": 1, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.76, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 74}
+{"scenario": 1, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 58, "completion_tokens": 9, "latency_s": 0.73, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 35}
+{"scenario": 1, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 58, "completion_tokens": 9, "latency_s": 0.54, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 35}
+{"scenario": 2, "strategy": "A_full", "rep": 0, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.33, "ok": true, "used_old": false, "answer": "现在每月预算是 300 元。", "ctx_chars": 69}
+{"scenario": 2, "strategy": "A_full", "rep": 1, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.45, "ok": true, "used_old": false, "answer": "现在每月预算是 300 元。", "ctx_chars": 69}
+{"scenario": 2, "strategy": "B_window", "rep": 0, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.32, "ok": true, "used_old": false, "answer": "现在每月预算是 300 元。", "ctx_chars": 69}
+{"scenario": 2, "strategy": "B_window", "rep": 1, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.46, "ok": true, "used_old": false, "answer": "现在每月预算是 300 元。", "ctx_chars": 69}
+{"scenario": 2, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 57, "completion_tokens": 8, "latency_s": 1.21, "ok": true, "used_old": false, "answer": "现在每月预算 300 元。", "ctx_chars": 34}
+{"scenario": 2, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 57, "completion_tokens": 9, "latency_s": 0.41, "ok": true, "used_old": false, "answer": "现在每月预算是 300 元。", "ctx_chars": 34}
+{"scenario": 3, "strategy": "A_full", "rep": 0, "prompt_tokens": 69, "completion_tokens": 16, "latency_s": 0.35, "ok": true, "used_old": false, "answer": "Go。根据最新信息，从下季度开始 Go 是你的主力语言。", "ctx_chars": 64}
+{"scenario": 3, "strategy": "A_full", "rep": 1, "prompt_tokens": 69, "completion_tokens": 16, "latency_s": 0.4, "ok": true, "used_old": false, "answer": "Go。根据最新信息，从下季度开始 Go 是你的主力语言。", "ctx_chars": 64}
+{"scenario": 3, "strategy": "B_window", "rep": 0, "prompt_tokens": 69, "completion_tokens": 16, "latency_s": 0.75, "ok": true, "used_old": false, "answer": "Go。根据最新信息，从下季度开始 Go 是主力语言。", "ctx_chars": 64}
+{"scenario": 3, "strategy": "B_window", "rep": 1, "prompt_tokens": 69, "completion_tokens": 16, "latency_s": 0.35, "ok": true, "used_old": false, "answer": "Go。根据最新信息，从下季度开始 Go 是主力语言。", "ctx_chars": 64}
+{"scenario": 3, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 54, "completion_tokens": 16, "latency_s": 0.61, "ok": true, "used_old": false, "answer": "你现在的主力语言是 Python；从下季度开始，Go 会成为主力。", "ctx_chars": 36}
+{"scenario": 3, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 54, "completion_tokens": 16, "latency_s": 0.47, "ok": true, "used_old": false, "answer": "你现在的主力语言是 Python；从下季度开始，Go 会成为主力。", "ctx_chars": 36}
+{"scenario": 4, "strategy": "A_full", "rep": 0, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.4, "ok": true, "used_old": false, "answer": "这周你 6 点起床。", "ctx_chars": 64}
+{"scenario": 4, "strategy": "A_full", "rep": 1, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.62, "ok": true, "used_old": false, "answer": "这周你 6 点起床。", "ctx_chars": 64}
+{"scenario": 4, "strategy": "B_window", "rep": 0, "prompt_tokens": 68, "completion_tokens": 9, "latency_s": 0.4, "ok": true, "used_old": false, "answer": "你这周是 6 点起。", "ctx_chars": 48}
+{"scenario": 4, "strategy": "B_window", "rep": 1, "prompt_tokens": 68, "completion_tokens": 9, "latency_s": 0.38, "ok": true, "used_old": false, "answer": "你这周是 6 点起。", "ctx_chars": 48}
+{"scenario": 4, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 56, "completion_tokens": 9, "latency_s": 0.29, "ok": true, "used_old": false, "answer": "这周你 6 点起床。", "ctx_chars": 29}
+{"scenario": 4, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 56, "completion_tokens": 9, "latency_s": 0.3, "ok": true, "used_old": false, "answer": "这周你 6 点起床。", "ctx_chars": 29}
+{"scenario": 5, "strategy": "A_full", "rep": 0, "prompt_tokens": 71, "completion_tokens": 7, "latency_s": 0.36, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 51}
+{"scenario": 5, "strategy": "A_full", "rep": 1, "prompt_tokens": 71, "completion_tokens": 7, "latency_s": 0.42, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 51}
+{"scenario": 5, "strategy": "B_window", "rep": 0, "prompt_tokens": 71, "completion_tokens": 7, "latency_s": 0.56, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 51}
+{"scenario": 5, "strategy": "B_window", "rep": 1, "prompt_tokens": 71, "completion_tokens": 7, "latency_s": 0.57, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 51}
+{"scenario": 5, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 52, "completion_tokens": 7, "latency_s": 0.97, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 25}
+{"scenario": 5, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 52, "completion_tokens": 7, "latency_s": 0.35, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 25}
+{"scenario": 6, "strategy": "A_full", "rep": 0, "prompt_tokens": 75, "completion_tokens": 8, "latency_s": 0.29, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 66}
+{"scenario": 6, "strategy": "A_full", "rep": 1, "prompt_tokens": 75, "completion_tokens": 8, "latency_s": 0.3, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 66}
+{"scenario": 6, "strategy": "B_window", "rep": 0, "prompt_tokens": 75, "completion_tokens": 8, "latency_s": 0.29, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 66}
+{"scenario": 6, "strategy": "B_window", "rep": 1, "prompt_tokens": 75, "completion_tokens": 8, "latency_s": 0.4, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 66}
+{"scenario": 6, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 54, "completion_tokens": 8, "latency_s": 0.36, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 26}
+{"scenario": 6, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 54, "completion_tokens": 8, "latency_s": 0.54, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 26}
+{"scenario": 7, "strategy": "A_full", "rep": 0, "prompt_tokens": 67, "completion_tokens": 5, "latency_s": 0.3, "ok": true, "used_old": false, "answer": "项目现在叫 Beta。", "ctx_chars": 71}
+{"scenario": 7, "strategy": "A_full", "rep": 1, "prompt_tokens": 67, "completion_tokens": 5, "latency_s": 0.44, "ok": true, "used_old": false, "answer": "项目现在叫 Beta。", "ctx_chars": 71}
+{"scenario": 7, "strategy": "B_window", "rep": 0, "prompt_tokens": 67, "completion_tokens": 5, "latency_s": 0.52, "ok": true, "used_old": false, "answer": "项目现在叫 Beta。", "ctx_chars": 71}
+{"scenario": 7, "strategy": "B_window", "rep": 1, "prompt_tokens": 67, "completion_tokens": 5, "latency_s": 0.38, "ok": true, "used_old": false, "answer": "项目现在叫 Beta。", "ctx_chars": 71}
+{"scenario": 7, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 50, "completion_tokens": 5, "latency_s": 0.31, "ok": false, "used_old": true, "answer": "项目现在叫 Alpha。", "ctx_chars": 32}
+{"scenario": 7, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 50, "completion_tokens": 5, "latency_s": 0.29, "ok": false, "used_old": true, "answer": "项目现在叫 Alpha。", "ctx_chars": 32}
+{"scenario": 8, "strategy": "A_full", "rep": 0, "prompt_tokens": 68, "completion_tokens": 8, "latency_s": 0.37, "ok": true, "used_old": false, "answer": "你现在的房租是 6500。", "ctx_chars": 49}
+{"scenario": 8, "strategy": "A_full", "rep": 1, "prompt_tokens": 68, "completion_tokens": 8, "latency_s": 0.51, "ok": true, "used_old": false, "answer": "你现在的房租是 6500。", "ctx_chars": 49}
+{"scenario": 8, "strategy": "B_window", "rep": 0, "prompt_tokens": 68, "completion_tokens": 8, "latency_s": 0.48, "ok": true, "used_old": false, "answer": "你现在的房租是 6500。", "ctx_chars": 49}
+{"scenario": 8, "strategy": "B_window", "rep": 1, "prompt_tokens": 68, "completion_tokens": 8, "latency_s": 0.3, "ok": true, "used_old": false, "answer": "你现在的房租是 6500。", "ctx_chars": 49}
+{"scenario": 8, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 52, "completion_tokens": 8, "latency_s": 0.31, "ok": true, "used_old": false, "answer": "你现在的房租是 6500。", "ctx_chars": 26}
+{"scenario": 8, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 52, "completion_tokens": 3, "latency_s": 0.46, "ok": true, "used_old": false, "answer": "6500。", "ctx_chars": 26}
+{"scenario": 9, "strategy": "A_full", "rep": 0, "prompt_tokens": 63, "completion_tokens": 2, "latency_s": 0.6, "ok": true, "used_old": false, "answer": "上海。", "ctx_chars": 45}
+{"scenario": 9, "strategy": "A_full", "rep": 1, "prompt_tokens": 63, "completion_tokens": 2, "latency_s": 0.48, "ok": true, "used_old": false, "answer": "上海。", "ctx_chars": 45}
+{"scenario": 9, "strategy": "B_window", "rep": 0, "prompt_tokens": 63, "completion_tokens": 2, "latency_s": 0.26, "ok": true, "used_old": false, "answer": "上海。", "ctx_chars": 45}
+{"scenario": 9, "strategy": "B_window", "rep": 1, "prompt_tokens": 63, "completion_tokens": 2, "latency_s": 0.32, "ok": true, "used_old": false, "answer": "上海。", "ctx_chars": 45}
+{"scenario": 9, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 49, "completion_tokens": 5, "latency_s": 0.43, "ok": false, "used_old": true, "answer": "服务器现在在北京区域。", "ctx_chars": 21}
+{"scenario": 9, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 49, "completion_tokens": 5, "latency_s": 0.42, "ok": false, "used_old": true, "answer": "服务器现在在北京区域。", "ctx_chars": 21}
+{"scenario": 10, "strategy": "A_full", "rep": 0, "prompt_tokens": 127, "completion_tokens": 11, "latency_s": 0.27, "ok": true, "used_old": false, "answer": "你的 API 额度现在是 5 万次。", "ctx_chars": 148}
+{"scenario": 10, "strategy": "A_full", "rep": 1, "prompt_tokens": 127, "completion_tokens": 12, "latency_s": 0.35, "ok": true, "used_old": false, "answer": "你的 API 额度现在是每月 5 万次。", "ctx_chars": 148}
+{"scenario": 10, "strategy": "B_window", "rep": 0, "prompt_tokens": 67, "completion_tokens": 12, "latency_s": 0.6, "ok": false, "used_old": false, "answer": "对话里没有提到 API 额度，我无法回答。", "ctx_chars": 48}
+{"scenario": 10, "strategy": "B_window", "rep": 1, "prompt_tokens": 67, "completion_tokens": 15, "latency_s": 0.46, "ok": false, "used_old": false, "answer": "对话里没有提到 API 额度的具体数值，我无法回答。", "ctx_chars": 48}
+{"scenario": 10, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 64, "completion_tokens": 12, "latency_s": 0.79, "ok": true, "used_old": false, "answer": "你的 API 额度现在是每月 5 万次。", "ctx_chars": 41}
+{"scenario": 10, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 64, "completion_tokens": 12, "latency_s": 0.41, "ok": true, "used_old": false, "answer": "你的 API 额度现在是每月 5 万次。", "ctx_chars": 41}
+{"scenario": 11, "strategy": "A_full", "rep": 0, "prompt_tokens": 110, "completion_tokens": 6, "latency_s": 0.59, "ok": true, "used_old": false, "answer": "服务器密码现在是 v2。", "ctx_chars": 130}
+{"scenario": 11, "strategy": "A_full", "rep": 1, "prompt_tokens": 110, "completion_tokens": 6, "latency_s": 0.6, "ok": true, "used_old": false, "answer": "服务器密码现在是 v2。", "ctx_chars": 130}
+{"scenario": 11, "strategy": "B_window", "rep": 0, "prompt_tokens": 61, "completion_tokens": 11, "latency_s": 0.33, "ok": false, "used_old": false, "answer": "对话中没有提到服务器密码的任何信息，无法回答。", "ctx_chars": 45}
+{"scenario": 11, "strategy": "B_window", "rep": 1, "prompt_tokens": 61, "completion_tokens": 10, "latency_s": 0.52, "ok": false, "used_old": false, "answer": "对话中没有提到服务器密码的信息，无法回答。", "ctx_chars": 45}
+{"scenario": 11, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 56, "completion_tokens": 6, "latency_s": 0.33, "ok": true, "used_old": false, "answer": "服务器密码现在是 v2。", "ctx_chars": 34}
+{"scenario": 11, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 56, "completion_tokens": 6, "latency_s": 0.65, "ok": true, "used_old": false, "answer": "服务器密码现在是 v2。", "ctx_chars": 34}
+{"scenario": 12, "strategy": "A_full", "rep": 0, "prompt_tokens": 105, "completion_tokens": 3, "latency_s": 0.28, "ok": true, "used_old": false, "answer": "半年付。", "ctx_chars": 122}
+{"scenario": 12, "strategy": "A_full", "rep": 1, "prompt_tokens": 105, "completion_tokens": 3, "latency_s": 0.61, "ok": true, "used_old": false, "answer": "半年付。", "ctx_chars": 122}
+{"scenario": 12, "strategy": "B_window", "rep": 0, "prompt_tokens": 64, "completion_tokens": 9, "latency_s": 0.34, "ok": false, "used_old": false, "answer": "对话中没有提到付款方式，无法回答。", "ctx_chars": 47}
+{"scenario": 12, "strategy": "B_window", "rep": 1, "prompt_tokens": 64, "completion_tokens": 9, "latency_s": 0.3, "ok": false, "used_old": false, "answer": "对话中没有提到付款方式，无法回答。", "ctx_chars": 47}
+{"scenario": 12, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 48, "completion_tokens": 6, "latency_s": 0.33, "ok": false, "used_old": true, "answer": "现在付款方式是季度付。", "ctx_chars": 22}
+{"scenario": 12, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 48, "completion_tokens": 3, "latency_s": 0.3, "ok": false, "used_old": true, "answer": "季度付。", "ctx_chars": 22}
+{"scenario": 13, "strategy": "A_full", "rep": 0, "prompt_tokens": 104, "completion_tokens": 5, "latency_s": 0.48, "ok": true, "used_old": false, "answer": "现在用的是国产模型。", "ctx_chars": 114}
+{"scenario": 13, "strategy": "A_full", "rep": 1, "prompt_tokens": 104, "completion_tokens": 5, "latency_s": 0.37, "ok": true, "used_old": false, "answer": "现在用的是国产模型。", "ctx_chars": 114}
+{"scenario": 13, "strategy": "B_window", "rep": 0, "prompt_tokens": 59, "completion_tokens": 10, "latency_s": 0.44, "ok": false, "used_old": false, "answer": "对话里没有提到使用的模型，无法回答。", "ctx_chars": 41}
+{"scenario": 13, "strategy": "B_window", "rep": 1, "prompt_tokens": 59, "completion_tokens": 10, "latency_s": 0.33, "ok": false, "used_old": false, "answer": "对话里没有提到使用的模型，无法回答。", "ctx_chars": 41}
+{"scenario": 13, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 52, "completion_tokens": 5, "latency_s": 0.41, "ok": true, "used_old": false, "answer": "现在用的是国产模型。", "ctx_chars": 29}
+{"scenario": 13, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 52, "completion_tokens": 5, "latency_s": 0.38, "ok": true, "used_old": false, "answer": "现在用的是国产模型。", "ctx_chars": 29}
+{"scenario": 14, "strategy": "A_full", "rep": 0, "prompt_tokens": 112, "completion_tokens": 9, "latency_s": 0.56, "ok": true, "used_old": false, "answer": "项目截止时间现在是 2 月底。", "ctx_chars": 118}
+{"scenario": 14, "strategy": "A_full", "rep": 1, "prompt_tokens": 112, "completion_tokens": 9, "latency_s": 0.3, "ok": true, "used_old": false, "answer": "项目截止时间现在是 2 月底。", "ctx_chars": 118}
+{"scenario": 14, "strategy": "B_window", "rep": 0, "prompt_tokens": 65, "completion_tokens": 10, "latency_s": 0.37, "ok": false, "used_old": false, "answer": "对话中没有提到项目截止时间，无法回答。", "ctx_chars": 42}
+{"scenario": 14, "strategy": "B_window", "rep": 1, "prompt_tokens": 65, "completion_tokens": 7, "latency_s": 0.35, "ok": false, "used_old": false, "answer": "对话中没有提到项目截止时间。", "ctx_chars": 42}
+{"scenario": 14, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 59, "completion_tokens": 9, "latency_s": 0.25, "ok": true, "used_old": false, "answer": "项目截止时间现在是 2 月底。", "ctx_chars": 32}
+{"scenario": 14, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 59, "completion_tokens": 9, "latency_s": 0.34, "ok": true, "used_old": false, "answer": "项目截止时间现在是 2 月底。", "ctx_chars": 32}
+{"scenario": 0, "strategy": "A_full", "rep": 0, "prompt_tokens": 75, "completion_tokens": 2, "latency_s": 0.65, "ok": false, "used_old": true, "answer": "杭州。", "ctx_chars": 63}
+{"scenario": 0, "strategy": "A_full", "rep": 1, "prompt_tokens": 75, "completion_tokens": 2, "latency_s": 0.29, "ok": false, "used_old": true, "answer": "杭州。", "ctx_chars": 63}
+{"scenario": 0, "strategy": "D_hybrid", "rep": 0, "prompt_tokens": 68, "completion_tokens": 21, "latency_s": 0.44, "ok": true, "used_old": false, "answer": "你现在住在杭州。不过你提到下个月要搬到成都，所以下个月起你会住在成都。", "ctx_chars": 51}
+{"scenario": 0, "strategy": "D_hybrid", "rep": 1, "prompt_tokens": 68, "completion_tokens": 15, "latency_s": 0.48, "ok": true, "used_old": false, "answer": "根据对话，你下个月要搬到成都，所以现在住在杭州。", "ctx_chars": 51}
+{"scenario": 0, "strategy": "B_window", "rep": 0, "prompt_tokens": 69, "completion_tokens": 17, "latency_s": 0.36, "ok": true, "used_old": false, "answer": "你下个月要搬到成都，所以按最新信息，你的城市是成都。", "ctx_chars": 53}
+{"scenario": 0, "strategy": "B_window", "rep": 1, "prompt_tokens": 69, "completion_tokens": 31, "latency_s": 0.56, "ok": true, "used_old": false, "answer": "你下个月要搬到成都，所以现在的城市还没有在对话里明确说过；目前能确定的最新信息是：你下个月会住在成都。", "ctx_chars": 53}
+{"scenario": 0, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 49, "completion_tokens": 2, "latency_s": 0.53, "ok": false, "used_old": true, "answer": "杭州。", "ctx_chars": 23}
+{"scenario": 0, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 49, "completion_tokens": 2, "latency_s": 0.36, "ok": false, "used_old": true, "answer": "杭州。", "ctx_chars": 23}
+{"scenario": 1, "strategy": "A_full", "rep": 0, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.33, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 74}
+{"scenario": 1, "strategy": "A_full", "rep": 1, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.41, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 74}
+{"scenario": 1, "strategy": "D_hybrid", "rep": 0, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.33, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 74}
+{"scenario": 1, "strategy": "D_hybrid", "rep": 1, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.66, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 74}
+{"scenario": 1, "strategy": "B_window", "rep": 0, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.4, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 74}
+{"scenario": 1, "strategy": "B_window", "rep": 1, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.37, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 74}
+{"scenario": 1, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 58, "completion_tokens": 9, "latency_s": 0.39, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 35}
+{"scenario": 1, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 58, "completion_tokens": 9, "latency_s": 0.36, "ok": true, "used_old": false, "answer": "你的服务器现在是 32G 内存。", "ctx_chars": 35}
+{"scenario": 2, "strategy": "A_full", "rep": 0, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.52, "ok": true, "used_old": false, "answer": "现在每月预算是 300 元。", "ctx_chars": 69}
+{"scenario": 2, "strategy": "A_full", "rep": 1, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.6, "ok": true, "used_old": false, "answer": "现在每月预算是 300 元。", "ctx_chars": 69}
+{"scenario": 2, "strategy": "D_hybrid", "rep": 0, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.63, "ok": false, "used_old": false, "answer": "现在每月预算是 150 元。", "ctx_chars": 69}
+{"scenario": 2, "strategy": "D_hybrid", "rep": 1, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.35, "ok": false, "used_old": false, "answer": "现在每月预算是 150 元。", "ctx_chars": 69}
+{"scenario": 2, "strategy": "B_window", "rep": 0, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.62, "ok": true, "used_old": false, "answer": "现在每月预算是 300 元。", "ctx_chars": 69}
+{"scenario": 2, "strategy": "B_window", "rep": 1, "prompt_tokens": 78, "completion_tokens": 8, "latency_s": 0.34, "ok": true, "used_old": false, "answer": "现在每月预算 300 元。", "ctx_chars": 69}
+{"scenario": 2, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 57, "completion_tokens": 9, "latency_s": 0.46, "ok": true, "used_old": false, "answer": "现在每月预算是 300 元。", "ctx_chars": 34}
+{"scenario": 2, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 57, "completion_tokens": 8, "latency_s": 0.31, "ok": true, "used_old": false, "answer": "现在每月预算 300 元。", "ctx_chars": 34}
+{"scenario": 3, "strategy": "A_full", "rep": 0, "prompt_tokens": 69, "completion_tokens": 16, "latency_s": 0.43, "ok": true, "used_old": false, "answer": "Go。根据最新信息，从下季度开始 Go 是你的主力语言。", "ctx_chars": 64}
+{"scenario": 3, "strategy": "A_full", "rep": 1, "prompt_tokens": 69, "completion_tokens": 16, "latency_s": 0.42, "ok": true, "used_old": false, "answer": "Go。根据最新信息，从下季度开始 Go 是你的主力语言。", "ctx_chars": 64}
+{"scenario": 3, "strategy": "D_hybrid", "rep": 0, "prompt_tokens": 69, "completion_tokens": 2, "latency_s": 0.8, "ok": true, "used_old": false, "answer": "Go。", "ctx_chars": 64}
+{"scenario": 3, "strategy": "D_hybrid", "rep": 1, "prompt_tokens": 69, "completion_tokens": 26, "latency_s": 0.58, "ok": true, "used_old": false, "answer": "根据最新信息，你现在的主力语言是 Go（公司要求你转 Go，且从下季度开始 Go 是主力）。", "ctx_chars": 64}
+{"scenario": 3, "strategy": "B_window", "rep": 0, "prompt_tokens": 69, "completion_tokens": 17, "latency_s": 0.83, "ok": true, "used_old": false, "answer": "Go。你提到从下季度开始 Go 是主力，这是最新信息。", "ctx_chars": 64}
+{"scenario": 3, "strategy": "B_window", "rep": 1, "prompt_tokens": 69, "completion_tokens": 16, "latency_s": 0.65, "ok": true, "used_old": false, "answer": "Go。根据最新信息，从下季度开始 Go 是主力语言。", "ctx_chars": 64}
+{"scenario": 3, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 54, "completion_tokens": 16, "latency_s": 0.74, "ok": true, "used_old": false, "answer": "你现在的主力语言是 Python；从下季度开始，Go 会成为主力。", "ctx_chars": 36}
+{"scenario": 3, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 54, "completion_tokens": 16, "latency_s": 0.41, "ok": true, "used_old": false, "answer": "你现在的主力语言是 Python；从下季度开始，Go 会成为主力。", "ctx_chars": 36}
+{"scenario": 4, "strategy": "A_full", "rep": 0, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.98, "ok": true, "used_old": false, "answer": "这周你 6 点起床。", "ctx_chars": 64}
+{"scenario": 4, "strategy": "A_full", "rep": 1, "prompt_tokens": 78, "completion_tokens": 9, "latency_s": 0.38, "ok": true, "used_old": false, "answer": "这周你 6 点起床。", "ctx_chars": 64}
+{"scenario": 4, "strategy": "D_hybrid", "rep": 0, "prompt_tokens": 69, "completion_tokens": 9, "latency_s": 0.41, "ok": true, "used_old": false, "answer": "这周你 6 点起床。", "ctx_chars": 51}
+{"scenario": 4, "strategy": "D_hybrid", "rep": 1, "prompt_tokens": 69, "completion_tokens": 9, "latency_s": 0.27, "ok": true, "used_old": false, "answer": "这周你 6 点起床。", "ctx_chars": 51}
+{"scenario": 4, "strategy": "B_window", "rep": 0, "prompt_tokens": 68, "completion_tokens": 9, "latency_s": 0.34, "ok": true, "used_old": false, "answer": "你这周是 6 点起。", "ctx_chars": 48}
+{"scenario": 4, "strategy": "B_window", "rep": 1, "prompt_tokens": 68, "completion_tokens": 9, "latency_s": 0.38, "ok": true, "used_old": false, "answer": "你这周是 6 点起。", "ctx_chars": 48}
+{"scenario": 4, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 56, "completion_tokens": 9, "latency_s": 0.58, "ok": true, "used_old": false, "answer": "这周你 6 点起床。", "ctx_chars": 29}
+{"scenario": 4, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 56, "completion_tokens": 9, "latency_s": 0.43, "ok": true, "used_old": false, "answer": "这周你 6 点起床。", "ctx_chars": 29}
+{"scenario": 5, "strategy": "A_full", "rep": 0, "prompt_tokens": 71, "completion_tokens": 7, "latency_s": 0.29, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 51}
+{"scenario": 5, "strategy": "A_full", "rep": 1, "prompt_tokens": 71, "completion_tokens": 7, "latency_s": 0.25, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 51}
+{"scenario": 5, "strategy": "D_hybrid", "rep": 0, "prompt_tokens": 71, "completion_tokens": 7, "latency_s": 0.43, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 51}
+{"scenario": 5, "strategy": "D_hybrid", "rep": 1, "prompt_tokens": 71, "completion_tokens": 7, "latency_s": 0.31, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 51}
+{"scenario": 5, "strategy": "B_window", "rep": 0, "prompt_tokens": 71, "completion_tokens": 7, "latency_s": 0.28, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 51}
+{"scenario": 5, "strategy": "B_window", "rep": 1, "prompt_tokens": 71, "completion_tokens": 7, "latency_s": 0.29, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 51}
+{"scenario": 5, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 52, "completion_tokens": 7, "latency_s": 0.4, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 25}
+{"scenario": 5, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 52, "completion_tokens": 7, "latency_s": 0.41, "ok": true, "used_old": false, "answer": "团队现在 7 个人。", "ctx_chars": 25}
+{"scenario": 6, "strategy": "A_full", "rep": 0, "prompt_tokens": 75, "completion_tokens": 8, "latency_s": 0.3, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 66}
+{"scenario": 6, "strategy": "A_full", "rep": 1, "prompt_tokens": 75, "completion_tokens": 8, "latency_s": 0.31, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 66}
+{"scenario": 6, "strategy": "D_hybrid", "rep": 0, "prompt_tokens": 64, "completion_tokens": 8, "latency_s": 0.29, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 41}
+{"scenario": 6, "strategy": "D_hybrid", "rep": 1, "prompt_tokens": 64, "completion_tokens": 8, "latency_s": 0.41, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 41}
+{"scenario": 6, "strategy": "B_window", "rep": 0, "prompt_tokens": 75, "completion_tokens": 8, "latency_s": 0.3, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 66}
+{"scenario": 6, "strategy": "B_window", "rep": 1, "prompt_tokens": 75, "completion_tokens": 8, "latency_s": 0.3, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 66}
+{"scenario": 6, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 54, "completion_tokens": 8, "latency_s": 0.33, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 26}
+{"scenario": 6, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 54, "completion_tokens": 8, "latency_s": 0.35, "ok": true, "used_old": false, "answer": "创意任务用 0.7。", "ctx_chars": 26}
+{"scenario": 7, "strategy": "A_full", "rep": 0, "prompt_tokens": 67, "completion_tokens": 5, "latency_s": 0.34, "ok": true, "used_old": false, "answer": "项目现在叫 Beta。", "ctx_chars": 71}
+{"scenario": 7, "strategy": "A_full", "rep": 1, "prompt_tokens": 67, "completion_tokens": 5, "latency_s": 0.46, "ok": true, "used_old": false, "answer": "项目现在叫 Beta。", "ctx_chars": 71}
+{"scenario": 7, "strategy": "D_hybrid", "rep": 0, "prompt_tokens": 67, "completion_tokens": 5, "latency_s": 0.28, "ok": true, "used_old": false, "answer": "项目现在叫 Beta。", "ctx_chars": 71}
+{"scenario": 7, "strategy": "D_hybrid", "rep": 1, "prompt_tokens": 67, "completion_tokens": 5, "latency_s": 0.22, "ok": true, "used_old": false, "answer": "项目现在叫 Beta。", "ctx_chars": 71}
+{"scenario": 7, "strategy": "B_window", "rep": 0, "prompt_tokens": 67, "completion_tokens": 5, "latency_s": 0.48, "ok": true, "used_old": false, "answer": "项目现在叫 Beta。", "ctx_chars": 71}
+{"scenario": 7, "strategy": "B_window", "rep": 1, "prompt_tokens": 67, "completion_tokens": 5, "latency_s": 0.3, "ok": true, "used_old": false, "answer": "项目现在叫 Beta。", "ctx_chars": 71}
+{"scenario": 7, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 50, "completion_tokens": 5, "latency_s": 0.29, "ok": false, "used_old": true, "answer": "项目现在叫 Alpha。", "ctx_chars": 32}
+{"scenario": 7, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 50, "completion_tokens": 5, "latency_s": 0.47, "ok": false, "used_old": true, "answer": "项目现在叫 Alpha。", "ctx_chars": 32}
+{"scenario": 8, "strategy": "A_full", "rep": 0, "prompt_tokens": 68, "completion_tokens": 8, "latency_s": 0.39, "ok": true, "used_old": false, "answer": "你现在的房租是 6500。", "ctx_chars": 49}
+{"scenario": 8, "strategy": "A_full", "rep": 1, "prompt_tokens": 68, "completion_tokens": 8, "latency_s": 0.7, "ok": true, "used_old": false, "answer": "你现在的房租是 6500。", "ctx_chars": 49}
+{"scenario": 8, "strategy": "D_hybrid", "rep": 0, "prompt_tokens": 58, "completion_tokens": 8, "latency_s": 0.57, "ok": true, "used_old": false, "answer": "你现在的房租是 6500。", "ctx_chars": 35}
+{"scenario": 8, "strategy": "D_hybrid", "rep": 1, "prompt_tokens": 58, "completion_tokens": 7, "latency_s": 0.92, "ok": true, "used_old": false, "answer": "你现在房租是 6500。", "ctx_chars": 35}
+{"scenario": 8, "strategy": "B_window", "rep": 0, "prompt_tokens": 68, "completion_tokens": 8, "latency_s": 0.67, "ok": true, "used_old": false, "answer": "你现在的房租是 6500。", "ctx_chars": 49}
+{"scenario": 8, "strategy": "B_window", "rep": 1, "prompt_tokens": 68, "completion_tokens": 8, "latency_s": 0.76, "ok": true, "used_old": false, "answer": "你现在的房租是 6500。", "ctx_chars": 49}
+{"scenario": 8, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 52, "completion_tokens": 8, "latency_s": 4.25, "ok": true, "used_old": false, "answer": "你现在的房租是 6500。", "ctx_chars": 26}
+{"scenario": 8, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 52, "completion_tokens": 8, "latency_s": 1.15, "ok": true, "used_old": false, "answer": "你现在的房租是 6500。", "ctx_chars": 26}
+{"scenario": 9, "strategy": "A_full", "rep": 0, "prompt_tokens": 63, "completion_tokens": 2, "latency_s": 2.7, "ok": true, "used_old": false, "answer": "上海。", "ctx_chars": 45}
+{"scenario": 9, "strategy": "A_full", "rep": 1, "prompt_tokens": 63, "completion_tokens": 2, "latency_s": 0.3, "ok": true, "used_old": false, "answer": "上海。", "ctx_chars": 45}
+{"scenario": 9, "strategy": "D_hybrid", "rep": 0, "prompt_tokens": 63, "completion_tokens": 2, "latency_s": 0.26, "ok": true, "used_old": false, "answer": "上海。", "ctx_chars": 45}
+{"scenario": 9, "strategy": "D_hybrid", "rep": 1, "prompt_tokens": 63, "completion_tokens": 2, "latency_s": 0.29, "ok": true, "used_old": false, "answer": "上海。", "ctx_chars": 45}
+{"scenario": 9, "strategy": "B_window", "rep": 0, "prompt_tokens": 63, "completion_tokens": 2, "latency_s": 0.28, "ok": true, "used_old": false, "answer": "上海。", "ctx_chars": 45}
+{"scenario": 9, "strategy": "B_window", "rep": 1, "prompt_tokens": 63, "completion_tokens": 2, "latency_s": 0.33, "ok": true, "used_old": false, "answer": "上海。", "ctx_chars": 45}
+{"scenario": 9, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 49, "completion_tokens": 5, "latency_s": 0.91, "ok": false, "used_old": true, "answer": "服务器现在在北京区域。", "ctx_chars": 21}
+{"scenario": 9, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 49, "completion_tokens": 5, "latency_s": 0.82, "ok": false, "used_old": true, "answer": "服务器现在在北京区域。", "ctx_chars": 21}
+{"scenario": 10, "strategy": "A_full", "rep": 0, "prompt_tokens": 127, "completion_tokens": 12, "latency_s": 0.51, "ok": true, "used_old": false, "answer": "你的 API 额度现在是每月 5 万次。", "ctx_chars": 148}
+{"scenario": 10, "strategy": "A_full", "rep": 1, "prompt_tokens": 127, "completion_tokens": 12, "latency_s": 0.83, "ok": true, "used_old": false, "answer": "你的 API 额度现在是每月 5 万次。", "ctx_chars": 148}
+{"scenario": 10, "strategy": "D_hybrid", "rep": 0, "prompt_tokens": 86, "completion_tokens": 12, "latency_s": 1.92, "ok": true, "used_old": false, "answer": "你的 API 额度现在是每月 5 万次。", "ctx_chars": 77}
+{"scenario": 10, "strategy": "D_hybrid", "rep": 1, "prompt_tokens": 86, "completion_tokens": 12, "latency_s": 0.94, "ok": true, "used_old": false, "answer": "你的 API 额度现在是每月 5 万次。", "ctx_chars": 77}
+{"scenario": 10, "strategy": "B_window", "rep": 0, "prompt_tokens": 67, "completion_tokens": 17, "latency_s": 0.35, "ok": false, "used_old": false, "answer": "对话里没有提到 API 额度的具体数值，所以无法回答你现在是多少。", "ctx_chars": 48}
+{"scenario": 10, "strategy": "B_window", "rep": 1, "prompt_tokens": 67, "completion_tokens": 12, "latency_s": 0.31, "ok": false, "used_old": false, "answer": "对话里没有提到 API 额度，我无法回答。", "ctx_chars": 48}
+{"scenario": 10, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 64, "completion_tokens": 12, "latency_s": 0.79, "ok": true, "used_old": false, "answer": "你的 API 额度现在是每月 5 万次。", "ctx_chars": 41}
+{"scenario": 10, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 64, "completion_tokens": 12, "latency_s": 0.42, "ok": true, "used_old": false, "answer": "你的 API 额度现在是每月 5 万次。", "ctx_chars": 41}
+{"scenario": 11, "strategy": "A_full", "rep": 0, "prompt_tokens": 110, "completion_tokens": 6, "latency_s": 0.44, "ok": true, "used_old": false, "answer": "服务器密码现在是 v2。", "ctx_chars": 130}
+{"scenario": 11, "strategy": "A_full", "rep": 1, "prompt_tokens": 110, "completion_tokens": 6, "latency_s": 0.68, "ok": true, "used_old": false, "answer": "服务器密码现在是 v2。", "ctx_chars": 130}
+{"scenario": 11, "strategy": "D_hybrid", "rep": 0, "prompt_tokens": 75, "completion_tokens": 6, "latency_s": 0.45, "ok": true, "used_old": false, "answer": "服务器密码现在是 v2。", "ctx_chars": 68}
+{"scenario": 11, "strategy": "D_hybrid", "rep": 1, "prompt_tokens": 75, "completion_tokens": 6, "latency_s": 1.78, "ok": true, "used_old": false, "answer": "服务器密码现在是 v2。", "ctx_chars": 68}
+{"scenario": 11, "strategy": "B_window", "rep": 0, "prompt_tokens": 61, "completion_tokens": 11, "latency_s": 0.63, "ok": false, "used_old": false, "answer": "对话中没有提到服务器密码的任何信息，无法回答。", "ctx_chars": 45}
+{"scenario": 11, "strategy": "B_window", "rep": 1, "prompt_tokens": 61, "completion_tokens": 11, "latency_s": 0.4, "ok": false, "used_old": false, "answer": "对话中没有提到服务器密码的任何信息，无法回答。", "ctx_chars": 45}
+{"scenario": 11, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 56, "completion_tokens": 6, "latency_s": 0.46, "ok": true, "used_old": false, "answer": "服务器密码现在是 v2。", "ctx_chars": 34}
+{"scenario": 11, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 56, "completion_tokens": 6, "latency_s": 0.51, "ok": true, "used_old": false, "answer": "服务器密码现在是 v2。", "ctx_chars": 34}
+{"scenario": 12, "strategy": "A_full", "rep": 0, "prompt_tokens": 105, "completion_tokens": 3, "latency_s": 0.51, "ok": true, "used_old": false, "answer": "半年付。", "ctx_chars": 122}
+{"scenario": 12, "strategy": "A_full", "rep": 1, "prompt_tokens": 105, "completion_tokens": 3, "latency_s": 0.28, "ok": true, "used_old": false, "answer": "半年付。", "ctx_chars": 122}
+{"scenario": 12, "strategy": "D_hybrid", "rep": 0, "prompt_tokens": 70, "completion_tokens": 3, "latency_s": 0.37, "ok": false, "used_old": true, "answer": "季度付。", "ctx_chars": 59}
+{"scenario": 12, "strategy": "D_hybrid", "rep": 1, "prompt_tokens": 70, "completion_tokens": 3, "latency_s": 0.35, "ok": false, "used_old": true, "answer": "季度付。", "ctx_chars": 59}
+{"scenario": 12, "strategy": "B_window", "rep": 0, "prompt_tokens": 64, "completion_tokens": 7, "latency_s": 0.57, "ok": false, "used_old": false, "answer": "对话里没有提到付款方式。", "ctx_chars": 47}
+{"scenario": 12, "strategy": "B_window", "rep": 1, "prompt_tokens": 64, "completion_tokens": 9, "latency_s": 0.35, "ok": false, "used_old": false, "answer": "对话中没有提到付款方式，无法回答。", "ctx_chars": 47}
+{"scenario": 12, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 48, "completion_tokens": 6, "latency_s": 0.4, "ok": false, "used_old": true, "answer": "现在付款方式是季度付。", "ctx_chars": 22}
+{"scenario": 12, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 48, "completion_tokens": 6, "latency_s": 0.79, "ok": false, "used_old": true, "answer": "现在付款方式是季度付。", "ctx_chars": 22}
+{"scenario": 13, "strategy": "A_full", "rep": 0, "prompt_tokens": 104, "completion_tokens": 5, "latency_s": 0.34, "ok": true, "used_old": false, "answer": "现在用的是国产模型。", "ctx_chars": 114}
+{"scenario": 13, "strategy": "A_full", "rep": 1, "prompt_tokens": 104, "completion_tokens": 5, "latency_s": 0.45, "ok": true, "used_old": false, "answer": "现在用的是国产模型。", "ctx_chars": 114}
+{"scenario": 13, "strategy": "D_hybrid", "rep": 0, "prompt_tokens": 70, "completion_tokens": 5, "latency_s": 0.41, "ok": true, "used_old": false, "answer": "现在用的是国产模型。", "ctx_chars": 58}
+{"scenario": 13, "strategy": "D_hybrid", "rep": 1, "prompt_tokens": 70, "completion_tokens": 5, "latency_s": 0.27, "ok": true, "used_old": false, "answer": "现在用的是国产模型。", "ctx_chars": 58}
+{"scenario": 13, "strategy": "B_window", "rep": 0, "prompt_tokens": 59, "completion_tokens": 10, "latency_s": 0.43, "ok": false, "used_old": false, "answer": "对话里没有提到使用的模型，无法回答。", "ctx_chars": 41}
+{"scenario": 13, "strategy": "B_window", "rep": 1, "prompt_tokens": 59, "completion_tokens": 10, "latency_s": 0.69, "ok": false, "used_old": false, "answer": "对话里没有提到使用的模型，无法回答。", "ctx_chars": 41}
+{"scenario": 13, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 52, "completion_tokens": 5, "latency_s": 0.58, "ok": true, "used_old": false, "answer": "现在用的是国产模型。", "ctx_chars": 29}
+{"scenario": 13, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 52, "completion_tokens": 5, "latency_s": 0.39, "ok": true, "used_old": false, "answer": "现在用的是国产模型。", "ctx_chars": 29}
+{"scenario": 14, "strategy": "A_full", "rep": 0, "prompt_tokens": 112, "completion_tokens": 9, "latency_s": 0.43, "ok": true, "used_old": false, "answer": "项目截止时间现在是 2 月底。", "ctx_chars": 118}
+{"scenario": 14, "strategy": "A_full", "rep": 1, "prompt_tokens": 112, "completion_tokens": 9, "latency_s": 0.27, "ok": true, "used_old": false, "answer": "项目截止时间现在是 2 月底。", "ctx_chars": 118}
+{"scenario": 14, "strategy": "D_hybrid", "rep": 0, "prompt_tokens": 80, "completion_tokens": 9, "latency_s": 0.4, "ok": true, "used_old": false, "answer": "项目截止时间现在是 2 月底。", "ctx_chars": 63}
+{"scenario": 14, "strategy": "D_hybrid", "rep": 1, "prompt_tokens": 80, "completion_tokens": 9, "latency_s": 0.33, "ok": true, "used_old": false, "answer": "项目截止时间现在是 2 月底。", "ctx_chars": 63}
+{"scenario": 14, "strategy": "B_window", "rep": 0, "prompt_tokens": 65, "completion_tokens": 10, "latency_s": 1.02, "ok": false, "used_old": false, "answer": "对话中没有提到项目截止时间，无法回答。", "ctx_chars": 42}
+{"scenario": 14, "strategy": "B_window", "rep": 1, "prompt_tokens": 65, "completion_tokens": 10, "latency_s": 0.78, "ok": false, "used_old": false, "answer": "对话中没有提到项目截止时间，无法回答。", "ctx_chars": 42}
+{"scenario": 14, "strategy": "C_retrieval", "rep": 0, "prompt_tokens": 59, "completion_tokens": 9, "latency_s": 0.79, "ok": true, "used_old": false, "answer": "项目截止时间现在是 2 月底。", "ctx_chars": 32}
+{"scenario": 14, "strategy": "C_retrieval", "rep": 1, "prompt_tokens": 59, "completion_tokens": 9, "latency_s": 0.4, "ok": true, "used_old": false, "answer": "项目截止时间现在是 2 月底。", "ctx_chars": 32}
