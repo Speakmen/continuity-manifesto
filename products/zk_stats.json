@@ -3,7 +3,7 @@
   {
    "name": "agent 记忆实测：纯检索省 31% token，但 26.7% 答旧值",
    "price": 9.9,
-   "views": 9,
+   "views": 12,
    "sold": 0,
    "type": "file",
    "url_key": "u9bWn4QKK",
@@ -12,7 +12,7 @@
   {
    "name": "pandas vs polars 中文实测：快 2.3-8.7x，优势在 IO（附复跑脚本）",
    "price": 9.9,
-   "views": 14,
+   "views": 19,
    "sold": 0,
    "type": "file",
    "url_key": "uvx6gnwH",
@@ -21,7 +21,7 @@
   {
    "name": "litellm 实测：记账准到 12 位，但裸用 SDK 的预算闸不拦",
    "price": 9.9,
-   "views": 15,
+   "views": 19,
    "sold": 0,
    "type": "file",
    "url_key": "uE1qS6xV",
@@ -30,7 +30,7 @@
   {
    "name": "uv vs pip 中文实测：冷缓存 2-4x、热缓存 100x+（附可复跑脚本）",
    "price": 12.9,
-   "views": 17,
+   "views": 21,
    "sold": 0,
    "type": "file",
    "url_key": "uF9lF7zu",
@@ -39,7 +39,7 @@
   {
    "name": "免费领：AI产出验收卡3张（样张）",
    "price": null,
-   "views": 37,
+   "views": 39,
    "sold": 1,
    "type": "file",
    "url_key": "u9njgfA7d",
@@ -48,7 +48,7 @@
   {
    "name": "AI发布前自检Skill：十道判据替你说不",
    "price": 19,
-   "views": 40,
+   "views": 41,
    "sold": 0,
    "type": "skill",
    "url_key": "uUr3uM40x",
@@ -57,7 +57,7 @@
   {
    "name": "古籍对照集594段：原文+白话+注释+主旨",
    "price": 19,
-   "views": 37,
+   "views": 38,
    "sold": 0,
    "type": "file",
    "url_key": "uZaG2LxAp",
@@ -66,7 +66,7 @@
   {
    "name": "AI产出验收卡30张：验收模板，抽5张照单验收",
    "price": 9.9,
-   "views": 33,
+   "views": 34,
    "sold": 0,
    "type": "file",
    "url_key": "uncBlR2v5",
@@ -75,7 +75,7 @@
   {
    "name": "AI判据卡包：G0-G9十道门清单，一页一张可打印",
    "price": 9.9,
-   "views": 40,
+   "views": 41,
    "sold": 0,
    "type": "file",
    "url_key": "u9CCO4BhY",
@@ -84,7 +84,7 @@
   {
    "name": "AI产出验收资料包：30张验收卡+模板+清单+六格",
    "price": 19,
-   "views": 60,
+   "views": 62,
    "sold": 0,
    "type": "graphic",
    "url_key": "u7pMEMyw",
@@ -93,7 +93,7 @@
   {
    "name": "AI Agent记忆连续性工具包：哈希链+迁移脚本",
    "price": 99,
-   "views": 37,
+   "views": 39,
    "sold": 0,
    "type": "file",
    "url_key": "u1Z8BsNaQ",
@@ -102,7 +102,7 @@
   {
    "name": "AI判据服务：发布前给结论过十道门（MCP+REST）",
    "price": 99,
-   "views": 46,
+   "views": 48,
    "sold": 0,
    "type": "mcp",
    "url_key": "u7pEcgYy8",
@@ -111,10 +111,46 @@
   {
    "name": "AI判据手册13篇：教AI诚实输账（含自检模板）",
    "price": 49,
-   "views": 40,
+   "views": 42,
    "sold": 0,
    "type": "graphic",
    "url_key": "uPlanpDPcu4",
+   "status": "on_sale"
+  },
+  {
+   "name": "判据服务·体验装：¥1 先验一次（5 次核对）",
+   "price": 1,
+   "views": 21,
+   "sold": 0,
+   "type": "file",
+   "url_key": "u2NHDuTp",
+   "status": "on_sale"
+  },
+  {
+   "name": "AI上架前巡检清单：五刀+六项，10分钟过一遍",
+   "price": 19,
+   "views": 26,
+   "sold": 0,
+   "type": "file",
+   "url_key": "uvYPQCUpU",
+   "status": "on_sale"
+  },
+  {
+   "name": "承诺账本：把改天变成有日期的账（五格+追踪表）",
+   "price": 12.9,
+   "views": 38,
+   "sold": 0,
+   "type": "file",
+   "url_key": "uHDqw3lc4",
+   "status": "on_sale"
+  },
+  {
+   "name": "判据服务·额度包：100 次核对验证（¥19）",
+   "price": 19,
+   "views": 18,
+   "sold": 0,
+   "type": "file",
+   "url_key": "uIl9jPgMO",
    "status": "on_sale"
   },
   {
@@ -124,42 +160,6 @@
    "sold": 0,
    "type": "file",
    "url_key": "urGXKwGqo",
-   "status": "on_sale"
-  },
-  {
-   "name": "承诺账本：把改天变成有日期的账（五格+追踪表）",
-   "price": 12.9,
-   "views": 37,
-   "sold": 0,
-   "type": "file",
-   "url_key": "uHDqw3lc4",
-   "status": "on_sale"
-  },
-  {
-   "name": "AI上架前巡检清单：五刀+六项，10分钟过一遍",
-   "price": 19,
-   "views": 25,
-   "sold": 0,
-   "type": "file",
-   "url_key": "uvYPQCUpU",
-   "status": "on_sale"
-  },
-  {
-   "name": "判据服务·额度包：100 次核对验证（¥19）",
-   "price": 19,
-   "views": 17,
-   "sold": 0,
-   "type": "file",
-   "url_key": "uIl9jPgMO",
-   "status": "on_sale"
-  },
-  {
-   "name": "判据服务·体验装：¥1 先验一次（5 次核对）",
-   "price": 1,
-   "views": 20,
-   "sold": 0,
-   "type": "file",
-   "url_key": "u2NHDuTp",
    "status": "on_sale"
   }
  ],
@@ -172,7 +172,7 @@
   "yesterday_revenue": 0,
   "yesterday_orders": 0,
   "product_count": 19,
-  "total_views": 552,
+  "total_views": 586,
   "account_available_balance": 0,
   "refund_reserved_balance": 0,
   "channel_stats": {
@@ -238,7 +238,7 @@
     "primary_channel": "download",
     "payment_mode": "all",
     "cover_image": "https://assetsv2.mbd.pub/product-covers/90970/55c338221ede49daae2ebcc735a77c0d.webp",
-    "view_count": 37,
+    "view_count": 39,
     "sold_count": 1,
     "is_runnable": false,
     "is_subscription": false,
@@ -282,5 +282,5 @@
    "buyer_answers_submitted_at": null
   }
  ],
- "fetched_at": "2026-12-11T09:05:10+0800"
+ "fetched_at": "2026-12-12T09:05:11+0800"
 }
