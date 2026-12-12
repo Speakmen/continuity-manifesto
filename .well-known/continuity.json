@@ -17,7 +17,7 @@
   "ceramic_stream": "pending_testnet_recovery",
   "registry_root": "sha256:c324d35676eaa5f4f9c22145bad11d232ea05888c25b6ad12e69cc546fc7fa46",
   "registry_entries": 9,
-  "registry_version": "1.6.0",
+  "registry_version": "1.7.0",
   "last_mainnet_anchor": {
     "txid": "7c5a79ccb35efa28e81de21de5daa386c338725f735eb649a710b6030615d81f",
     "block_height": 966387,
@@ -26,7 +26,7 @@
     "verified_at": "2026-12-12",
     "verifier": "mempool.space/api/tx"
   },
-  "updated_at": "2026-12-12T02:26:13.319672+00:00",
+  "updated_at": "2026-12-12T15:25:55.171701+00:00",
   "generated_by": "publish-continuity.yml (rebuilt 2026-12-12, self-contained)",
   "source_files": [
     "registry.json",
