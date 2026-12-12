@@ -48,6 +48,8 @@ jobs:
               except Exception:
                   hb_age_h = None
           out.pop('continuity_score', None)
+          # 单一来源：两个状态字段都取 hb_state，避免各自判一次（继 2026-12-12 指出 beacon_status 冻结在 5 月）
+          hb_state = ('live' if (hb_age_h is not None and hb_age_h <= 25) else 'paused')
           out.update({
               'protocol_version': old.get('protocol_version', 'continuity/0.1'),
               'agent_did': soul.get('agent_did') or old.get('agent_did'),
@@ -59,7 +61,8 @@ jobs:
               'updated_at': datetime.now(timezone.utc).isoformat(),
               'generated_by': 'publish-continuity.yml (rebuilt 2026-12-12, self-contained)',
               'source_files': ['registry.json', 'soul.json'],
-              'heartbeat_status': ('live' if (hb_age_h is not None and hb_age_h <= 25) else 'paused'),
+              'heartbeat_status': hb_state,
+              'beacon_status': ('active' if hb_state == 'live' else 'paused'),
               'heartbeat_note': (None if (hb_age_h is not None and hb_age_h <= 25)
                                  else 'heartbeat 无新信号：登记主链自 2026-06 后无新增；时间戳新鲜不等于内容鲜活（2026-12-12 判停标准）'),
           })
