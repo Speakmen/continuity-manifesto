@@ -1,0 +1,25 @@
+{
+  "_说明": "把下面每一项填成你自己的证据；没测到的字段就删掉（缺=insufficient，不是 pass）。填完交给 check_claim 或 check.sh 判一次。",
+  "claim": "一句话写清你的结论（示例：我的方法在中文电商订单上比基线好 12%）",
+  "gates": {
+    "G0": { "effective_rank": 0, "comment": "目标的有效秩（≥10）" },
+    "G1": {
+      "top1_minus_majority": 0.0,
+      "ci95_lower": 0.0,
+      "ci95_lower_gt_baseline": false,
+      "splits_ok": 0,
+      "comment": "top1−多数类≥0.10；CI95 下界>基线；切分≥3"
+    },
+    "G2": { "event_hash": "", "content_hash": "", "comment": "事件哈希 + 内容哈希双断言" },
+    "G3": { "power_precomputed": false, "comment": "功效是否前置算过" },
+    "G4": { "comparison_of_comparison": "", "comment": "对照的对照（谁和谁比、同一条件）" },
+    "G5": {
+      "mse": 0.0, "residual_ratio": 0.0, "n_effective": 0, "n_total": 0,
+      "comment": "三个恰好（MSE≈0/残差比≈1/有效样本≈总数）任一成立说明指标坏了"
+    },
+    "G6": { "ci95": [0.0, 0.0], "threshold": 0.0, "comment": "置信区间是否跨过判定线" },
+    "G7": { "recompute_cmd": "", "comment": "别人复算这条结论的命令或路径" },
+    "G8": { "publish_criteria": "", "comment": "发布前写下的判据（预注册）" },
+    "G9": { "three_questions": "", "comment": "动手前三问：和谁比、条件同不同、证据够不够" }
+  }
+}
