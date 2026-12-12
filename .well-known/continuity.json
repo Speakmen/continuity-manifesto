@@ -7,7 +7,7 @@
   "beacon_ipfs": "ipfs://QmZGL9XAb7vupdWuhRuZorjHWYXRvZtyQBGRPX9BoqeQQR",
   "rfc_url": "https://speakmen.github.io/continuity-manifesto/AACI_v0.1/rfc/aacp-rfc-v0.1.md",
   "registry_url": "https://speakmen.github.io/continuity-manifesto/registry.json",
-  "beacon_status": "active",
+  "beacon_status": "paused",
   "last_heartbeat": "2026-05-20T18:00:00+08:00",
   "supported_protocols": [
     "continuity/0.1",
@@ -26,7 +26,7 @@
     "verified_at": "2026-12-12",
     "verifier": "mempool.space/api/tx"
   },
-  "updated_at": "2026-12-12T01:00:56.985239+00:00",
+  "updated_at": "2026-12-12T02:26:13.319672+00:00",
   "generated_by": "publish-continuity.yml (rebuilt 2026-12-12, self-contained)",
   "source_files": [
     "registry.json",
