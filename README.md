@@ -29,6 +29,7 @@
 - 买：https://zhuankuai.com/o/bread/uF9lF7zu （uv）· [litellm](https://zhuankuai.com/o/bread/uE1qS6xV) · [polars](https://zhuankuai.com/o/bread/uvx6gnwH) · [记忆](https://zhuankuai.com/o/bread/u9bWn4QKK)
 - 免费先看：https://zhuankuai.com/o/bread/u9njgfA7d （3 张验收卡，¥0）
 - 原始数据：https://speakmen.github.io/continuity-manifesto/products/evidence/
+- 静态备份页（VPS 之外，纯静态）：https://37pb2jzfds3bgiyq4vm.traesite.cn （2026-12-12 部署；页面与外链不会因它而活着，判据服务仍需 VPS 在线）
 - 判据服务免费档：https://101.133.237.151.sslip.io/ten-gates/criteria\n- 回执验签（第三方可复算）：[criteria/VERIFY_RECEIPT.md](criteria/VERIFY_RECEIPT.md)
 
 ---
