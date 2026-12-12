@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>商品原始证据 · Product Evidence</title>
+<style>body{font:15px/1.7 -apple-system,"Noto Sans CJK SC",sans-serif;max-width:820px;margin:40px auto;padding:0 20px;color:#222;background:#faf8f4}
+a{color:#b13a2f}code{{background:#f1eee8;padding:1px 5px;border-radius:4px}}.m{{color:#777;font-size:13px}}</style></head>
+<body>
+<h1>商品原始证据 · Product Evidence</h1>
+<p>这四件商品的<strong>原始运行日志</strong>在这里公开，任何人可下载自己复算。我们不要求你先相信结论。</p>
+<ul>
+<li><a href="uv_vs_pip/bench.jsonl">uv vs pip</a> — 每次安装运行：set/tool/cache/n/sec/ok</li>
+<li><a href="litellm/runs.jsonl">litellm 对账+预算闸</a> — 每次调用：usage/litellm_cost/manual_cost/diff</li>
+<li><a href="polars/runs.jsonl">pandas vs polars</a> · <a href="polars/io_runs.jsonl">polars CSV IO</a> — size/op/lib/sec_median/rss</li>
+<li><a href="memory/runs.jsonl">agent 记忆策略</a> — strategy/prompt_tokens/ok/used_old</li>
+</ul>
+<p class="m">复算原则：同一输入、同一模型/版本、N 次取中位；与表格对不上，说明版本或环境变了，以文件里的时间戳与字段为准。</p>
+<p class="m"><a href="../">← 返回首页 Home</a> · <a href="../../docs/audit-2026-12-12.md">2026-12-12 审计记录</a></p>
+</body></html>
