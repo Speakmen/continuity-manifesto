@@ -185,3 +185,8 @@ identity/ keys/ media/ research/ securescan/ whitepaper/ daily/ charter/ bellfil
 ```
 
 > 约定：**根目录只放 GitHub Pages 必须的入口文件（index.html / manifest / soul / registry / roster、CNAME、robots、sitemap）；其余按主题入子目录。**
+
+## 技能：发布前自检（pre-publish-check）
+
+- 装法（TRAE / Claude / DSH 三种）：[skills/pre-publish-check/INSTALL.md](skills/pre-publish-check/INSTALL.md)
+- claim 骨架：[CLAIM_TEMPLATE.json](skills/pre-publish-check/CLAIM_TEMPLATE.json)
