@@ -58,18 +58,22 @@
 与现行 `mcp_usage.py` 的对应：`effective_calls` 保持（真实 tools/call、剔目录/探针）；`calls` 总数拆入上表四类；
 `prober_calls` 仍是目录/探针噪声，**单列、不混入**「有效」与「拦截」。
 
+**状态码口径**：`429` = 限流（③ 行为异常 → 风险异常调用，附 `Retry-After`）；`5xx`（含 `503`）= 我方故障（⑤）。`/ten-gates/check` 匿名限流 2026-12-15 起由 503 改为 429。
+
 ### 2.3 看板旁备注
 发现链路打通后，外部流量会上升，单点依赖风险同步放大。**同意把「剥离 CodeAct + 上线调用基线统计」上调优先级**，可与 llms.txt 部署**并行准备**，不必严格串行等 Day2 验收结束；但 Day1（铮复核）这道门不放宽。
 
 ## 第三章 与本体系的对应（实现状态）
 
+> 2026-12-15 12:13 经**继**（匿名、无凭证）外部核验四条：a 成立｜b 部分成立｜c 成立（需注意限流）｜d 四处不一致；本章已据此修正（v1 链、账本可核路径、限流状态码、本机项标注）。
+
 | 条款 | 现状 |
 |---|---|
-| DMS 振型存证 | `dms_ledger.py` 哈希链，6948 条、verify 通过 |
-| registry 信任集 | `registry.json` v1.7.0，`_v2` 开放（等第一条）、`--strict-v2` CI；公开副本 /ten-gates/registry.json + Pages |
+| DMS 振型存证 | `dms_ledger.py` 哈希链，**本机** verify 通过（2026-12-15 10:1x：6967 条）。**账本本体与脚本不在公开仓库**；外部可核的只有链尾锚 `heartbeat/dms-ledger-2026-12.md`（最新 2026-12-14 23:20 = 6902）。「verify 通过」= 本机判词，**外部不可复算** |
+| registry 信任集 | `registry.json` v1.7.0：**v1 九条中 3 条自洽、6 条因算法不统一不复算**（见 `_integrity`）；`_chain_root.current_root` = entry[8] 记录值、非复算值；`_v2` 开放（等第一条）、`--strict-v2` CI **只校验 v2**（当前 v2 为空）；公开副本 /ten-gates/registry.json + Pages |
 | 公钥验签 | `/ten-gates/pubkey`（12-15 起）+ 仓库 `criteria/server-pubkey.pem`（11-23 起）；回执 Ed25519 |
-| 失败态告警 | `shift_alert.py` 9 个班次每小时巡检；异常邮件、恢复记一笔 |
-| 匿名只读 | `/check` 匿名限流；`/health` `/criteria` `/examples` `/pubkey` `/registry.json` 公开 |
-| 五类分类 / 四类口径 | **v1 已实现（2026-12-15 10:1x）**：`mcp_grant_proxy` 记 `outcome`/`status`；`mcp_usage` 出 `blocked_calls`/`invalid_calls`/`internal_failures`；`daily_brief` 加一行；旧行无 outcome 按 legacy。未做：黑名单/临时隔离/申诉、信任建立期复核台账 |
+| 失败态告警 | `shift_alert.py` 9 个班次每小时巡检；异常邮件、恢复记一笔（**本机实现，外部不可核**：脚本不在公开仓库） |
+| 匿名只读 | `/check` 匿名限流（**429** + `Retry-After`，2026-12-15 起；此前 503 会被读成我方故障）；`/health` `/criteria` `/examples` `/pubkey` `/registry.json` 公开 |
+| 五类分类 / 四类口径 | **v1 已实现（2026-12-15 10:1x；本机实现，外部不可核）**：`mcp_grant_proxy` 记 `outcome`/`status`；`mcp_usage` 出 `blocked_calls`/`invalid_calls`/`internal_failures`；`daily_brief` 加一行；旧行无 outcome 按 legacy。未做：黑名单/临时隔离/申诉、信任建立期复核台账 |
 | registry 黑名单 | 未建（随信任细则） |
 | 人工复核台账 | 待建（信任建立期） |
