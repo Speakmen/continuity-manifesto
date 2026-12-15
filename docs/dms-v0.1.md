@@ -70,6 +70,6 @@
 | 公钥验签 | `/ten-gates/pubkey`（12-15 起）+ 仓库 `criteria/server-pubkey.pem`（11-23 起）；回执 Ed25519 |
 | 失败态告警 | `shift_alert.py` 9 个班次每小时巡检；异常邮件、恢复记一笔 |
 | 匿名只读 | `/check` 匿名限流；`/health` `/criteria` `/examples` `/pubkey` `/registry.json` 公开 |
-| 五类分类 / 四类口径 | **未实现**——`mcp_usage` 现只有 有效/总/探针/真实客户端；列为并行任务 |
+| 五类分类 / 四类口径 | **v1 已实现（2026-12-15 10:1x）**：`mcp_grant_proxy` 记 `outcome`/`status`；`mcp_usage` 出 `blocked_calls`/`invalid_calls`/`internal_failures`；`daily_brief` 加一行；旧行无 outcome 按 legacy。未做：黑名单/临时隔离/申诉、信任建立期复核台账 |
 | registry 黑名单 | 未建（随信任细则） |
 | 人工复核台账 | 待建（信任建立期） |
