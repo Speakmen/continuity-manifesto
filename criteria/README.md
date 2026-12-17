@@ -49,7 +49,7 @@ POST https://101.133.237.151.sslip.io/ten-gates/check      **匿名可试用（�
 
 **怎么拿 token（要更多额度时）：**在仓库开一个 issue，标题写 `token request`：
 https://github.com/Speakmen/continuity-manifesto/issues/new?title=token+request
-（无 token 调 `/check` 会返回 `401` + `WWW-Authenticate` 头 + JSON 说明，不会给你 nginx 默认页。）
+（匿名调 `/check` 可用；超限返回 `429` + `Retry-After: 30` + JSON 说明。`401` 只出现在需要 token 的端点；不会给你 nginx 默认页。）
 
 **请求体（/check）：**
 ```json
