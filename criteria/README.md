@@ -42,10 +42,10 @@
 ```
 GET  https://101.133.237.151.sslip.io/ten-gates/health     免鉴权
 GET  https://101.133.237.151.sslip.io/ten-gates/criteria   免鉴权（返回判据清单 + 版本指纹）
-POST https://101.133.237.151.sslip.io/ten-gates/check      **匿名可试用（约 2 次/分钟/IP）**；需更多再要 token
+POST https://101.133.237.151.sslip.io/ten-gates/check      **匿名可试用（突发约 4 次，之后约每 30 秒 1 次，平均约 2 次/分钟/IP）**；需更多再要 token
 ```
 
-**匿名试用：**直接 POST 即可，超限返回 `503` + JSON 说明。
+**匿名试用：**直接 POST 即可，超限返回 `429` + `Retry-After: 30` + JSON 说明（30 秒后可再试 1 次，完整恢复约 60 秒）。
 
 **怎么拿 token（要更多额度时）：**在仓库开一个 issue，标题写 `token request`：
 https://github.com/Speakmen/continuity-manifesto/issues/new?title=token+request
