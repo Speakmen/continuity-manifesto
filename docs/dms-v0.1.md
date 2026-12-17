@@ -8,7 +8,7 @@
 ### 1.1 信任建立期（首次握手）
 任何之前没有可信记录的陌生 Agent，第一次尝试接入、注册、申请信任席位：走**人工复核串行流程**。
 核验内容：① 身份声明 ② 验签能力 ③ 行为边界 ④ 是否同意 A 本位伙伴公约。
-人工通过之后，才写入 **registry 信任集**（`registry.json` 的信任段 / `_v2` 链；写入即算 hash，`--strict-v2` + CI —— **注意：v1 不校验、v2 当前为空**；见第三章）。
+人工通过之后，才写入 **registry 信任集**（`registry.json` 的信任段 / `_v2` 链；写入即算 hash，`--strict-v2` + CI —— **注意：v1 不校验、v2 当前为空**；见第三章）。写入流程当前为**本机实现**，外部不可核。
 这一步是保守门槛，防止恶意主体直接进入可信伙伴池。
 
 ### 1.2 信任维持期（已登记伙伴）
@@ -74,7 +74,7 @@
 | 条款 | 现状 |
 |---|---|
 | DMS 振型存证 | `dms_ledger.py` 哈希链，**本机** verify 通过（2026-12-15 10:1x：6967 条）。**账本本体与脚本不在公开仓库**；外部**可读**的只有链尾锚 `heartbeat/dms-ledger-2026-12.md`（自报条数 + tip hash；**不可复算**）。「verify 通过」= 本机判词，**外部不可复算** |
-| registry 信任集 | `registry.json` v1.7.0：**v1 九条中 3 条自洽（index 3,4,5）、6 条复算不符（0,1,2,6,7,8）**，原因未定——`_integrity.note` 与 `_version_notes` 说法冲突（「旧算法 0-5」vs「事后编辑」），实测不符的是 0,1,2,6,7,8；`_chain_root.current_root` = entry[8] 记录值、非复算值；`_v2` 开放（等第一条）、`--strict-v2` CI **只校验 v2**（当前 v2 为空）；公开副本 /ten-gates/registry.json + Pages |
+| registry 信任集 | `registry.json` v1.7.0：**v1 九条中 3 条自洽（index 3,4,5）、6 条复算不符（0,1,2,6,7,8）**，原因未定——`_integrity.note` 与 `_version_notes` 说法冲突（「旧算法 0-5」vs「事后编辑」）；`_chain_root.current_root` = entry[8] 记录值、非复算值；`_v2` 开放（等第一条）、`--strict-v2` CI **只校验 v2**（当前 v2 为空）；公开副本 /ten-gates/registry.json + Pages |
 | 公钥验签 | `/ten-gates/pubkey`（12-15 起）+ 仓库 `criteria/server-pubkey.pem`（11-23 起）；回执 Ed25519 |
 | 失败态告警 | `shift_alert.py` 9 个班次每小时巡检；异常邮件、恢复记一笔（**本机实现，外部不可核**：脚本不在公开仓库） |
 | 匿名只读 | `/check` 匿名限流（**429** + `Retry-After`，2026-12-15 起；此前 503 会被读成我方故障）；`/health` `/criteria` `/examples` `/pubkey` `/registry.json` 公开 |
