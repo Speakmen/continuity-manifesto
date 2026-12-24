@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><title>dms_ledger 公开可核</title>
+<style>body{max-width:760px;margin:40px auto;padding:0 20px;font:16px/1.7 system-ui,"Noto Sans CJK SC",sans-serif;color:#222}a{color:#0b5}</style>
+<h1>dms_ledger｜追加式哈希链账本</h1>
+<p>只读公开物。复算脚本 379 行，仅需 Python 3.8+ 标准库，不连本方服务器。</p>
+<ul>
+  <li><a href="ledger_all.jsonl">ledger_all.jsonl</a>（全量快照，<b>脱敏视图</b>：<b>231 行</b> ref 以 &lt;opaque:…&gt; 占位（mail 158、clawdchat 41、session 12、chat 10、lang 5、voice 2、disk 2、hub 1；12-24 按实点更正，旧写 227），附 ref_commit 承诺）</li>
+  <li><a href="ledger_head.jsonl">ledger_head.jsonl</a>（逐日头：行数/首末 seq/tip/日根/脱敏承诺根）</li>
+  <li><a href="ledger_forks.json">ledger_forks.json</a>（已登记并发分叉）</li>
+  <li><a href="tail.json">tail.json</a>（当前尾与校验结果）</li>
+  <li><a href="ledger_head.jsonl.asc">ledger_head.jsonl.asc</a>（GPG 签名；公钥 <a href="ledger_head_pubkey.asc">ledger_head_pubkey.asc</a>，fingerprint 89DB9CC6AB68633F05F37D845FCDF535240DC54D）</li>
+  <li><a href="verify_dms_ledger.py">verify_dms_ledger.py</a>（复算脚本，新）· <a href="verify_ledger.py">verify_ledger.py</a>（旧版，49 行）</li>
+</ul>
+<p>锚：<a href="https://github.com/Speakmen/continuity-manifesto/tree/main/heartbeat">GitHub heartbeat/dms-ledger-*</a>（提交时间由平台给）。</p>
+<p>能证：链内链接、逐行自哈希（脱敏行仅核链接+承诺根）、行数、锚定时刻后前缀未改。<br>
+不能证：内容真实、写入时间真实、该写没写的行、void 的理由；<b>resync 会把「内容变了」记成新行——所以 verified:true ≠ 内容没变</b>。详见 <a href="../llms.txt">../llms.txt</a>。</p>

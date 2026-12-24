@@ -1,0 +1,26 @@
+{
+  "fork_registry_version": 1,
+  "noted_at": "2026-11-22T22:2x+08:00",
+  "cause": "append 无锁（2026-11-19 修复前），两次并发写入读到同一个 prev，产生同 seq 双行",
+  "forks": [
+    {
+      "seq": 4730,
+      "rows": [
+        {
+          "ts": "2026-11-19 15:00:12",
+          "kind": "bus",
+          "ref": "busseq:389",
+          "hash": "79d24b6c6928a4b9"
+        },
+        {
+          "ts": "2026-11-19 15:00:12",
+          "kind": "bus",
+          "ref": "busseq:388",
+          "hash": "4a1efb6fa2ac"
+        }
+      ],
+      "canonical": "busseq:389",
+      "treatment": "保留两行（链不能删）；verify 遇到登记过的 fork 只计数不判失败"
+    }
+  ]
+}
