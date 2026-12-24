@@ -35,5 +35,16 @@
  "void_targets": 162,
  "kind_file_count": 5270,
  "verify_result_note": "verify_result 括号内『文件 N 条』= 全链中 kind=file 的条数；与 ledger_total_lines 不矛盾",
- "void_note": "作废 162 = 不同目标 seq 数；void 行 307 条（历史上同一 seq 被重复作废过，后已幂等）"
+ "void_note": "作废 162 = 不同目标 seq 数；void 行 307 条（历史上同一 seq 被重复作废过，后已幂等）",
+ "dash_sha256_rows": {
+  "count": 310,
+  "void": 307,
+  "event": 3,
+  "event_seqs": [
+   5072,
+   5074,
+   5076
+  ]
+ },
+ "dash_note": "sha256='-' 不只 void：另有 3 行 kind=event（5072/5074/5076），按公式照算（'-' 参与哈希）"
 }

@@ -10,17 +10,18 @@
           "ts": "2026-11-19 15:00:12",
           "kind": "bus",
           "ref": "busseq:389",
-          "hash": "79d24b6c6928a4b9"
+          "hash": "79d24b6c6928a4b9e786e8ab9ec9ca8ecd65c1ec7caa4a17816b9178ce8f02d8"
         },
         {
           "ts": "2026-11-19 15:00:12",
           "kind": "bus",
           "ref": "busseq:388",
-          "hash": "4a1efb6fa2ac"
+          "hash": "4a1efb6fa2ac6638e27c7bcb335428d2df0f9f4111d0d59ad97c95406a2ec4fc"
         }
       ],
-      "canonical": "busseq:389",
-      "treatment": "保留两行（链不能删）；verify 遇到登记过的 fork 只计数不判失败"
+      "canonical": "busseq:388",
+      "treatment": "保留两行（链不能删）；verify 遇到登记过的 fork 只计数不判失败",
+      "note": "2026-12-24 校正：canonical 应为 busseq:388（链实际沿 4a1efb6f… 走）；两行 hash 补全为 64 位"
     }
   ]
 }
