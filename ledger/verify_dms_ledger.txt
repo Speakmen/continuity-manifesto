@@ -114,6 +114,13 @@ def verify_chain(rows, forks=None, start_prev=GENESIS):
                     problems.append((i, seq, "分叉行的 hash 不在登记集合内"))
                     break
                 stats["forks"] += 1
+                # 2026-12-24：分叉行也要自哈希并计入（此前 continue 少计 1 行 → 7466 应为 7467）
+                if not r.get("ref_opaque"):
+                    _w = line_hash(r["prev"], r["seq"], r["ts"], r["kind"], r["ref"], r["sha256"])
+                    if _w != r["hash"]:
+                        problems.append((i, seq, "分叉行自身哈希对不上：字段被改过"))
+                        break
+                    stats["self_hash_ok"] += 1
                 expect_seq = seq + 1
                 prev = r["hash"]
                 continue
